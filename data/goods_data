@@ -1,0 +1,417 @@
+goods_desc_tbl:
+	dw	none_desc
+	dw	chicken_desc
+	dw	baozi_desc
+	dw	butter_desc
+	dw	green_doufu_desc
+	dw	meat_desc
+	dw	tang_hulu_desc
+	dw	white_doufu_desc
+	dw	yao_desc
+	dw	shengji_desc
+	dw	dan_desc
+	dw	blade_desc
+	dw	kitchen_knife_desc
+	dw	dagger_desc
+	dw	fan_desc
+	dw	hock_desc
+	dw	knife_desc
+	dw	long_sword_desc
+	dw	needle_desc
+	dw	rope_desc
+	dw	scissors_desc
+	dw	staff_desc
+	dw	whip_desc
+	dw	gui_blade_desc
+	dw	gold_blade_desc
+	dw	flower_whip_desc
+	dw	fuchen_desc
+	dw	lblade_desc
+	dw	red_fuchen_desc
+	dw	xiao_desc
+	dw	flower_fan_desc
+	dw	hetun_blade_desc
+	dw	gang_zhang_desc
+	dw	qingfeng_sword_desc
+	dw	tie_guai_desc
+	dw	tie_sword_desc
+	dw	chufei_sword_desc
+	dw	ningbi_sword_desc
+	dw	xi_jian_desc
+	dw	black_cloth_desc
+	dw	glasses_desc
+	dw	green_flower_desc
+	dw	cloth_desc
+	dw	fine_cloth_desc
+	dw	beixin_desc
+	dw	pink_cloth_desc
+	dw	red_flower_desc
+	dw	flower_shoes_desc
+	dw	white_rose_desc
+	dw	tea_flower_desc
+	dw	flower_cloth_desc
+	dw	silk_shoes_desc
+	dw	silk_cloth_desc
+	dw	night_cloth_desc
+	dw	fancy_skirt_desc
+	dw	skirt_desc
+	dw	eye_patch_desc
+	dw	pifeng_desc
+	dw	martial_cloth_desc
+	dw	taoist_cloth_desc
+	dw	baipao_desc
+	dw	choupao_desc
+	dw	gold_armor_desc
+	dw	xiangmo_pao_desc
+	dw	nihong_yuyi_desc
+	dw	snow_baipao_desc
+	dw	silver_armor_desc
+	dw	baopi_desc
+	dw	hand_book_desc
+	dw	yellow_paper_desc
+	dw	blade_book_desc
+	dw	force_book_desc
+	dw	brush_desc
+	dw	diaogan_desc
+	dw	fish_desc
+	dw	skin_belt_desc
+	dw	yulou_desc
+	dw	sanjiao_desc
+	dw	meijiu_desc
+	dw	tulong_desc
+	dw	xiuhua_desc
+	dw	baodian_desc
+	
+	if	scode
+none_desc:
+	db	'none',0	
+chicken_desc:
+	db	'一支烤得香喷喷鸡腿,你还犹豫什麽？',0
+baozi_desc:
+	db	'一个香喷喷、热腾腾的大包子',0
+butter_desc:
+	db	'这是雪山特产,喝起来是既解渴又解饿',0
+green_doufu_desc:
+	db	'一块青翠碧绿的大豆腐',0
+meat_desc:
+	db	'上好的猪肉,肯定是没注过水的',0
+tang_hulu_desc:
+	db	'一串可口的糖葫芦,小孩最爱吃',0
+white_doufu_desc:
+	db	'一块白白嫩嫩的大豆腐',0
+yao_desc:
+	db	'由田七,血竭等药材配制的药剂,专治跌打损伤刀伤烫伤',0
+shengji_desc:
+	db	'一盒黑油油的药膏,闻上去有一股辛辣清凉的味道,令人精神一振',0
+dan_desc:
+	db	'这是一颗晶莹光洁的丹药,据说是虬髯客采海外精华提炼而成',0
+blade_desc:
+	db	'一把精钢打制的砍刀,看样子有十来斤左右',0
+kitchen_knife_desc:
+	db	'一把锋利的菜刀,看来是用上好的原料打造的,也是件不错的武器',0
+dagger_desc:
+	db	'这是一把看起相当普通的匕首',0
+fan_desc:
+	db	'这是一把不错的扇子,由硬檀香木制做,扇动时有股淡淡的香味',0
+hock_desc:
+	db	'这柄钩闪烁著寒光,看来甚是锋利,没有手柄,虽用起来有些不变,但却灵活异常',0
+knife_desc:
+	db	'这是一把很锋利的钢刀',0
+long_sword_desc:
+	db	'这是一把看起相当普通的长剑,份量大约有十来斤左右',0
+needle_desc:
+	db	'一种上等铁做成的缝衣针',0
+rope_desc:
+	db	'一捆结实的绳子,要是勒在脖子上,必死无疑',0
+scissors_desc:
+	db	'一把长而锋利的园工剪刀',0
+staff_desc:
+	db	'这是一件精钢制成的杖',0
+whip_desc:
+	db	'一条普通的长鞭',0
+gui_blade_desc:
+	db	'这把刀入手沉重,刀背上雕有一个狰狞鬼头,鬼头口衔金环,舞动时撞击刀身发出刺耳的声音',0
+gold_blade_desc:
+	db	'这柄刀紫光闪闪,冷气森森,是一柄厚背薄刃紫金八卦刀',0
+flower_whip_desc:
+	db	'这条鞭上棱角嶙峋,犹如雨后露珠,鞭身上镂空有梨花之形,正是李青照的成名兵器',0
+fuchen_desc:
+	db	'这柄拂尘看上去没什么特别,可尘尾却夹有钢丝,竟可以当软鞭使用',0
+lblade_desc:
+	db	'这是一把通体碧绿的弯刀,竟如同碧玉雕成.虽然分量不重,但非常趁手',0
+red_fuchen_desc:
+	db	'这是红拂女不离手的拂尘,尘尾由雪山蛛丝夹杂金丝绞成,是一条厉害的软鞭',0
+xiao_desc:
+	db	'这支萧由通体晶莹圆润的白玉制成,竟是一把称手的武器',0
+flower_fan_desc:
+	db	'这把扇子的扇骨是精钢打制的,展开时缘如利刃,乃是一把扇刀',0
+hetun_blade_desc:
+	db	'这是藤王丸成名的宝刀,刀身狭长且直,两侧各有古朴花纹,入手沉甸甸的',0
+gang_zhang_desc:
+	db	'一条又粗又长的精钢禅杖,上面镶著三个铜环',0
+qingfeng_sword_desc:
+	db	'这是一把又细又长的剑,剑身锐利',0
+tie_guai_desc:
+	db	'一条铁拐,看起来黑黝黝的,分量肯定不轻',0
+tie_sword_desc:
+	db	'一把锈迹驳驳的铁剑,但相当的锋利',0
+chufei_sword_desc:
+	db	'一把淡绿色的细剑,看起来非常的华丽',0
+ningbi_sword_desc:
+	db	'一把淡蓝色的细剑,剑身几乎透明,剑锋处闪著点点寒光,似乎喂了剧毒',0
+xi_jian_desc:
+	db	'一柄剑身窄细的长剑,只有两指来宽,却甚为锋利',0
+black_cloth_desc:
+	db	'这是一件黑油油的衣服,也不知是用什么布料做成的,摸上去十分柔软,可又十分坚韧',0
+glasses_desc:
+	db	'一副老花镜,戴上去试试看,一些东西变得清楚了',0
+green_flower_desc:
+	db	'一朵成熟冷静的绿牡丹',0
+cloth_desc:
+	db	'一件很普通的布衣',0
+fine_cloth_desc:
+	db	'一件做工精细的布衣',0
+beixin_desc:
+	db	'用熟牛皮制作的背心,看起来满结实的,就算用匕首也很难划破',0
+pink_cloth_desc:
+	db	'这件粉红色的绸衫上面绣著几只黄鹊,闻起来还有一股淡香',0
+red_flower_desc:
+	db	'一朵热烈绽放的红杜鹃',0
+flower_shoes_desc:
+	db	'一双女孩子穿的绣花鞋',0
+white_rose_desc:
+	db	'一朵神秘高贵的白玫瑰',0
+tea_flower_desc:
+	db	'一株生机勃勃的茶花',0
+flower_cloth_desc:
+	db	'这是用当时的提花术织成的绸衣,轻漂漂的,上面有若隐若现的花纹',0
+silk_shoes_desc:
+	db	'一双缎面洒金花的女鞋,小巧玲珑十分可爱',0
+silk_cloth_desc:
+	db	'这件宝蓝色缎衫上用苏绣点缀著青白色的梅花,十分雅致',0
+night_cloth_desc:
+	db	'这是一袭紧身短打扮的夜行衣,剪裁十分合身,穿上动作十分利索',0
+fancy_skirt_desc:
+	db	'这是一件看起来非常典雅的长裙,却不知是什么制成．',0
+skirt_desc:
+	db	'一条朦朦胧胧的纱裙,闻起来还有一股淡香',0
+eye_patch_desc:
+	db	'十兵卫请人特制的眼罩',0
+pifeng_desc:
+	db	'一件印有龟仙派标记的披风,穿在身上象鸟的翅膀',0
+martial_cloth_desc:
+	db	'一件印有龟仙派标记的武道服,又轻又耐穿',0
+taoist_cloth_desc:
+	db	'一件道袍,上面画有一个太极阴阳鱼',0
+baipao_desc:
+	db	'一件白色的粗布袍,虽然质的并不好,但裁剪精细,看起来别有风姿．',0
+choupao_desc:
+	db	'一件丝绸长袍,质的和裁剪都不错',0
+gold_armor_desc:
+	db	'一件金线织就的宝甲',0
+xiangmo_pao_desc:
+	db	'道士作法降魔时穿的道袍',0
+nihong_yuyi_desc:
+	db	'一件采集百禽羽毛一片片的穿成的衣裳,黑的是鹰毛,白的是雁翎',0
+snow_baipao_desc:
+	db	'一件丝制白袍,当胸绣著一只飞扬欲脱的大鹏鸟',0
+silver_armor_desc:
+	db	'一件银光灿灿的盔甲',0
+baopi_desc:
+	db	'一块色彩斑斓的豹皮,围在身上暖漾漾的',0
+hand_book_desc:
+	db	'这是一本年代久远的拳经,前两页是扎根入门的功夫,后面详细讲解了拳法的精义',0
+yellow_paper_desc:
+	db	'这是两张焦黄的纸页,上面有一些奇怪的图形,画了一些拳脚招式,可看起来又怪又笨拙得很',0
+blade_book_desc:
+	db	'这是一本讲解刀法总纲的书,里面有不少图解和文字,深入浅出的讲了不少精义',0
+force_book_desc:
+	db	'这本书上满是字体娟秀的蝇头小楷,记录了经脉运行和打坐周天的诸般法门',0
+brush_desc:
+	db	'一支毛笔,湘妃竹的笔杆,笔头上还有用过的墨迹',0
+diaogan_desc:
+	db	'一支钓杆,做工精良,很有韧性,是钓鱼的利器',0
+fish_desc:
+	db	'一条活蹦乱跳的大鲤鱼',0
+skin_belt_desc:
+	db	'用非常结实的牛皮制成的腰带',0
+yulou_desc:
+	db	'一个草编的鱼篓,专门用来装鱼的',0
+sanjiao_desc:
+	db	'三角形状的石板,年代相当久远',0
+meijiu_desc:
+	db	'上好的美酒,据说喝一瓶能醉上三个月',0
+tulong_desc:
+	db	'古人用来杀龙的刀,可以一击必杀,对人的效果不明',0
+xiuhua_desc:
+	db	'传说是用定海神珍铁磨成的绣花针',0
+baodian_desc:
+	db	'曾经在武林中引起血雨腥风的武功密籍,首页写着:欲练此功,必先自...',0
+
+	else
+
+none_desc:
+	db	'none',0	
+chicken_desc:
+	db	'や疦眔糛糛蔓籐,临礢枯ぐ或',0
+baozi_desc:
+	db	'糛糛荐乃乃',0
+butter_desc:
+	db	'硂琌撤疭玻,耻癬ㄓ琌琂秆戴秆緅',0
+green_doufu_desc:
+	db	'遏獵籄貉厚ě籊',0
+meat_desc:
+	db	'睫ψ,﹚琌⊿猔筁',0
+tang_hulu_desc:
+	db	'﹃縸脯莫,程稲',0
+white_doufu_desc:
+	db	'遏フフ灌灌ě籊',0
+yao_desc:
+	db	'パバ,﹀很单媚皌媚警,盡獀禴ゴ穕端端縎端',0
+shengji_desc:
+	db	'舶堵猳猳媚籌,籇Τǒ欢睲睤笵,弘',0
+dan_desc:
+	db	'硂琌聋垂键间う媚,沮弧琌腿緒弘地矗芬τΘ',0
+blade_desc:
+	db	'р弘葵ゴ,妓Τㄓょオ',0
+kitchen_knife_desc:
+	db	'р網垫,ㄓ琌ノゴ硑,琌ンぃ岿猌竟',0
+dagger_desc:
+	db	'硂琌р癬讽炊硄',0
+fan_desc:
+	db	'硂琌рぃ岿,パ祑廊れ暗,笆Τ睭睭',0
+hock_desc:
+	db	'硂琡筥皗脅帝碒,ㄓ琌網,⊿Τも琡,瘤ノ癬ㄓΤㄇぃ跑,玱艶钵盽',0
+knife_desc:
+	db	'硂琌р網葵',0
+long_sword_desc:
+	db	'硂琌р癬讽炊硄糃,秖Τㄓょオ',0
+needle_desc:
+	db	'贺单臟暗Θ羅︾皐',0
+rope_desc:
+	db	'挡龟梅,璶琌扒蹭,ゲ礚好',0
+scissors_desc:
+	db	'рτ網堕芭',0
+staff_desc:
+	db	'硂琌ン弘葵Θ',0
+whip_desc:
+	db	'兵炊硄聾',0
+gui_blade_desc:
+	db	'硂рも↖,璉繨Τ瞮礼碍繷,碍繷晃吏,籖笆疾阑ō祇φ羘',0
+gold_blade_desc:
+	db	'硂琡档皗皗,此此,琌琡玴璉痢档',0
+flower_whip_desc:
+	db	'硂兵聾俦à錬蝳,礢獴臩痌,聾ō皿Τ冰ぇ,タ琌獵酚Θ竟',0
+fuchen_desc:
+	db	'硂琡┴剐⊿ぐ疭,剐Ю玱ЖΤ葵捣,澈讽硁聾ㄏノ',0
+lblade_desc:
+	db	'硂琌р硄砰貉厚舠,澈貉ド繨Θ.瘤礛だ秖ぃ,獶盽禭も',0
+red_fuchen_desc:
+	db	'硂琌┴ぃ瞒も┴剐,剐Юパ撤碉捣Ж馒捣当Θ,琌兵糉甡硁聾',0
+xiao_desc:
+	db	'硂や拷パ硄砰垂键蛾柬フドΘ,澈琌р嘿も猌竟',0
+flower_fan_desc:
+	db	'硂р癌琌弘葵ゴ,甶秨絫,琌р',0
+hetun_blade_desc:
+	db	'硂琌妹Θ腳,ō疷,ㄢ凹ΤΦ,も↖╨╨',0
+gang_zhang_desc:
+	db	'兵彩弘葵罥,芧帝簧吏',0
+qingfeng_sword_desc:
+	db	'硂琌р灿糃,糃ō綰',0
+tie_guai_desc:
+	db	'兵臟╀,癬ㄓ堵翶翶,だ秖﹚ぃ淮',0
+tie_sword_desc:
+	db	'р拿格婚婚臟糃,讽網',0
+chufei_sword_desc:
+	db	'р睭厚︹灿糃,癬ㄓ獶盽地腞',0
+ningbi_sword_desc:
+	db	'р睭屡︹灿糃,糃ō硓,糃網矪皗帝翴翴碒,侈粿瑀',0
+xi_jian_desc:
+	db	'琡糃ō灿糃,Τㄢㄓ糴,玱網',0
+black_cloth_desc:
+	db	'硂琌ン堵猳猳︾狝,ぃ琌ノぐガ暗Θ,篘だ琗硁,だ绊洞',0
+glasses_desc:
+	db	'捌ρ描,拦刚刚,ㄇ狥﹁跑眔睲贰',0
+green_flower_desc:
+	db	'ΨΘ剪繰厚╠う',0
+cloth_desc:
+	db	'ン炊硄ガ︾',0
+fine_cloth_desc:
+	db	'ン暗弘灿ガ︾',0
+beixin_desc:
+	db	'ノ剪ブ璉み,癬ㄓ骸挡龟,碞衡ノ螟瘆',0
+pink_cloth_desc:
+	db	'硂ン︹瑚璵赂帝独腘,籇癬ㄓ临Τ睭',0
+red_flower_desc:
+	db	'Ψ荐疨红肶',0
+flower_shoes_desc:
+	db	'蛮赂綾',0
+white_rose_desc:
+	db	'Ψ蔼禥フ豪',0
+tea_flower_desc:
+	db	'ネ诀玨玨',0
+flower_cloth_desc:
+	db	'硂琌ノ讽矗ズ麓Θ瑚︾,淮簘簘,Τ璝留璝瞷',0
+silk_shoes_desc:
+	db	'蛮絭蟬綾,ォ膎だ稲',0
+silk_cloth_desc:
+	db	'硂ン腳屡︹絭璵ノ默赂翴后帝獵フ︹宾,だ懂璓',0
+night_cloth_desc:
+	db	'硂琌脓候ō祏ゴш︽︾,芭掉だō,笆だ',0
+fancy_skirt_desc:
+	db	'硂琌ン癬ㄓ獶盽ㄥ懂溉,玱ぃ琌ぐΘ',0
+skirt_desc:
+	db	'兵耡耡膅膅溉,籇癬ㄓ临Τ睭',0
+eye_patch_desc:
+	db	'矫叫疭泊竛',0
+pifeng_desc:
+	db	'ンΤ纓夹癘┸,ō禜尘籋',0
+martial_cloth_desc:
+	db	'ンΤ纓夹癘猌笵狝,淮瑻',0
+taoist_cloth_desc:
+	db	'ン笵砊,礶Τび伐潮锭辰',0
+baipao_desc:
+	db	'ンフ︹彩ガ砊,瘤礛借ぃ,掉芭弘灿,癬ㄓΤ',0
+choupao_desc:
+	db	'ン捣瑚砊,借㎝掉芭常ぃ岿',0
+gold_armor_desc:
+	db	'ン絬麓碞腳ヒ',0
+xiangmo_pao_desc:
+	db	'笵猭臸笵砊',0
+nihong_yuyi_desc:
+	db	'ン栋κ竀πをΘ︾籲,堵琌芅を,フ琌董厕',0
+snow_baipao_desc:
+	db	'ン捣フ砊,讽赂帝喘饼叉腜尘',0
+silver_armor_desc:
+	db	'ン蝗篱篱帛ヒ',0
+baopi_desc:
+	db	'遏︹眒闯你癨ブ,瞅ō穢簓簓',0
+hand_book_desc:
+	db	'硂琌セ环竒,玡ㄢ琌ゃひ,冈灿量秆猭弘竡',0
+yellow_paper_desc:
+	db	'硂琌ㄢ眎礘独,Τㄇ┣瓜,礶ㄇ竲┷Α,癬ㄓ┣猜╁眔',0
+blade_book_desc:
+	db	'硂琌セ量秆猭羆乎,ńΤぃぶ瓜秆㎝ゅ,瞏睱量ぃぶ弘竡',0
+force_book_desc:
+	db	'硂セ骸琌砰甋╭们繷发,癘魁竒笲︽㎝ゴГ㏄ぱ窖猭',0
+brush_desc:
+	db	'やを掸,答λ掸,掸繷临Τノ筁茎格',0
+diaogan_desc:
+	db	'や敞,暗弘▆,Τ洞┦,琌敞辰竟',0
+fish_desc:
+	db	'兵论睹铬肬辰',0
+skin_belt_desc:
+	db	'ノ獶盽挡龟ブΘ竬盿',0
+yulou_desc:
+	db	'絪辰罬,盡ノㄓ杆辰',0
+sanjiao_desc:
+	db	'àホ狾,讽环',0
+meijiu_desc:
+	db	'皊,沮弧耻瞺綤る',0
+tulong_desc:
+	db	'ノㄓ炳纒,阑ゲ炳,癸狦ぃ',0
+xiuhua_desc:	
+	db	'肚弧琌ノ﹚臟縤Θ赂皐',0
+baodian_desc:	
+	db	'纯竒猌狶いま癬﹀獴竰猌盞膟,糶帝:饼絤,ゲ...',0
+	endif

@@ -1,0 +1,25 @@
+mao17:
+	db	'茅十七',0,0,0
+	db	0,NONE_PAI,0,36
+	db	0,0,0,0
+	dd	35000
+	dw	0
+	db	26,27,21,21,22,25
+	dw	320,320,0,0,320
+	db	0
+	db	CLOTH|80h
+	db	0
+	db	0
+	db	0
+	dw	10000
+	db	TAIZU_KF|80h
+	db	0
+	db	0
+	db	0
+	db	TAIZU_KF|80h
+	db	4
+	db	BASIC_PARRY_KF,60
+	db	BASIC_BARE_KF,60
+	db	BASIC_DODGE_KF,100
+	db	TAIZU_KF,70
+	db	'茅十七是茅十八的哥哥,自从十八随韦小宝进京后就没回来,这不他一路找到小镇来了.',0

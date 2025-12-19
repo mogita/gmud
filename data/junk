@@ -1,0 +1,1467 @@
+
+;------------------------------------------------------------------
+;{lvl type 0}:{ap dp pp}:{damage force}:{action}
+;------------------------------------------------------------------
+baguad_addr:
+	db	8,0	;num attr
+	db	0,1,0
+	db	0,0,0
+	dw	40,0
+	dw	baguad1_desc
+	db	19,1,0
+	db	0,0,0
+	dw	50,0
+	dw	baguad2_desc
+	db	29,1,0
+	db	5,0,0
+	dw	60,0
+	dw	baguad3_desc
+	db	39,1,0
+	db	0,0,0
+	dw	75,0
+	dw	baguad4_desc
+	db	49,1,0
+	db	5,0,0
+	dw	80,0
+	dw	baguad5_desc
+	db	59,1,0
+	db	10,0,0
+	dw	90,0
+	dw	baguad6_desc
+	db	69,2,0
+	db	0,0,0
+	dw	50,50
+	dw	baguad7_desc
+	db	79,2,0
+	db	0,0,0
+	dw	120,0
+	dw	baguad8_desc
+
+baguad1_desc:
+	db	'$N一招「回身劈山刀」左足踏上一步,驀地里橫刀轉身,呼的一聲,向$n$1削去',0
+baguad2_desc:
+	db	'$N踏前數步「上步劈山」,刀帶勁風由上而下劈向$n',0
+baguad3_desc:
+	db	'$N雙手抱刀,急退兩步翻身躍起,一招「童子拜佛」力劈$n',0
+baguad4_desc:
+	db	'$N一招「朝陽刀」直劈$n$1,刀身帶動勁風直刮得$n耳邊生疼',0
+baguad5_desc:
+	db	'$N一招「削耳撩腮」舞個刀花,$n上盤要害盡被籠罩',0
+baguad6_desc:
+	db	'$N急踏兩步,一招「上步撩刀」由下而上撩向$n小腹',0
+baguad7_desc:
+	db	'$N刀交左手,「仙人指路」直刺$n,同時右手駢指點向$n$1',0
+baguad8_desc:
+	db	'$N一招「夜叉探海」竟以刀做劍,中宮直進刺向$n',0
+
+;------------------------------------------------------------------
+;{lvl type 0}:{ap dp pp}:{damage force}:{action}
+;------------------------------------------------------------------
+baguaz_addr:
+	db	6,0	;num attr
+	db	0,4,0
+	db	5,0,0
+	dw	0,80
+	dw	baguaz1_desc
+	db	0,4,0
+	db	0,0,0
+	dw	0,60
+	dw	baguaz2_desc
+	db	0,4,0
+	db	0,0,0
+	dw	0,40
+	dw	baguaz3_desc
+	db	0,0,0
+	db	15,10,10
+	dw	0,100
+	dw	baguaz4_desc
+	db	0,4,0
+	db	0,0,0
+	dw	0,70
+	dw	baguaz5_desc
+	db	0,4,0
+	db	10,0,0
+	dw	0,50
+	dw	baguaz6_desc
+
+baguaz1_desc:
+	db	'$N一招「背心釘」轉到$n身后一掌猛向$n背心靈台穴拍去',0
+baguaz2_desc:
+	db	'$N一招「游空探爪」,飛起身形自半空中變掌為抓鎖向$n$1',0
+baguaz3_desc:
+	db	'$N大喝一聲身形下伏,一招「劈雷墜地」捶向$n雙腿',0
+baguaz4_desc:
+	db	'$N運氣與掌,一瞬間掌心變的血紅,一式「掌心雷」推向$n',0
+baguaz5_desc:
+	db	'$N陰手翻起陽手跟進,一招「沒遮攔」結結實實的捶向$n$1',0
+baguaz6_desc:
+	db	'$N上步搶身,招中套招,一招「劈挂連環」連環攻向$n',0
+
+;------------------------------------------------------------------
+;{lvl type 0}:{ap dp pp}:{damage force}:{action}
+;------------------------------------------------------------------
+bazhen_addr:
+	db	9,0	;num attr
+	db	0,4,0
+	db	5,0,0
+	dw	0,80
+	dw	bazhen1_desc
+	db	19,4,0
+	db	0,0,0
+	dw	0,90
+	dw	bazhen2_desc
+	db	29,4,0
+	db	0,0,0
+	dw	0,100
+	dw	bazhen3_desc
+	db	39,0,0
+	db	5,0,0
+	dw	0,110
+	dw	bazhen4_desc
+	db	49,4,0
+	db	0,0,0
+	dw	0,120
+	dw	bazhen5_desc
+	db	59,4,0
+	db	10,0,0
+	dw	0,100
+	dw	bazhen6_desc
+	db	69,4,0
+	db	5,0,0
+	dw	0,150
+	dw	bazhen7_desc
+	db	79,4,0
+	db	5,0,0
+	dw	0,180
+	dw	bazhen8_desc
+	db	89,4,0
+	db	10,0,0
+	dw	0,220
+	dw	bazhen9_desc
+
+bazhen1_desc:
+	db	'$N走天陣跨乾位,使一招「天道無常」,抖臂發勁一掌攻向$n',0
+bazhen2_desc:
+	db	'$N轉地陣居坤位,一招「地震三崗」直取$n',0
+bazhen3_desc:
+	db	'$N上風陣取巽位,一招「風起云涌」掌勢變幻擊向$n',0
+bazhen4_desc:
+	db	'$N過云陣居震位,一式「云海茫茫」雙掌交錯擊向$n$1',0
+bazhen5_desc:
+	db	'$N腳下方位變幻,一招「飛龍居坎」左掌斜引右掌穿出,拍向$n$1',0
+bazhen6_desc:
+	db	'$N腳踏八卦方位,一招「鳥翔歸離」卻步抽身雙掌一前一后相繼擊向$n',0
+bazhen7_desc:
+	db	'$N步法雖急但八卦方位絲毫不亂,一招「蜿盤退艮」守中帶攻右掌划向$n$1',0
+bazhen8_desc:
+	db	'$N身法越轉越快,一瞬間踏遍天地風云四門,「四正四奇」連攻八掌',0
+bazhen9_desc:
+	db	'$N默念口決,由歸昧轉無妄,自同人趨大有,一招「四開四闔」連出十六掌',0
+
+;------------------------------------------------------------------
+hunyuan_addr:
+
+;------------------------------------------------------------------
+youlong_addr:
+	db	5,0	;num attr
+	dw	youlong1_desc
+	dw	youlong2_desc
+	dw	youlong3_desc
+	dw	youlong4_desc
+	dw	youlong5_desc
+youlong1_desc:
+	db	'$n暗運真氣,一招「龍飛鳳舞」遠遠避了開去',0
+youlong2_desc:
+	db	'$n一招「游龍戲鳳」,身影晃動早閃過一旁',0
+youlong3_desc:
+	db	'$n一式「龍翔在天」,急躍而起,在空中一個轉折落在丈外',0
+youlong4_desc:
+	db	'$n腳步錯落,暗踏梅花樁,一招「龍游掠波」閃了開去',0
+youlong5_desc:
+	db	'$n身形連晃使一招「云龍三現」,連續三個空心斛斗挑了開去',0
+
+;------------------------------------------------------------------
+huafei_addr:
+	db	6,0	;num attr
+	dw	huafei1_desc
+	dw	huafei2_desc
+	dw	huafei3_desc
+	dw	huafei4_desc
+	dw	huafei5_desc
+	dw	huafei6_desc
+huafei1_desc:
+	db	'$n一招「亂花迷人眼」,身形微動,早已閃在一旁',0
+huafei2_desc:
+	db	'$n衣裾輕擺,一招「蝶舞繞粱歸」避開這一招',0
+huafei3_desc:
+	db	'$n以手支頤,長嘆一聲「春深芳草盡」閃了開去',0
+huafei4_desc:
+	db	'$n使一招「山野花自紅」,輕輕飄出丈外',0
+huafei5_desc:
+	db	'$n纖腰輕扭,一式「蝶逐花香語」,$N的凌歷攻式盡皆落空',0
+huafei6_desc:
+	db	'$n衣袖輕揚一招「花痕思愁飛」,袖中飛出絢麗花瓣,一閃而過',0
+
+;------------------------------------------------------------------
+;{lvl type 0}:{ap dp pp}:{damage force}:{action}
+;------------------------------------------------------------------
+huatuan_addr:
+	db	7,0	;num attr
+	db	0,3,0
+	db	0,0,0
+	dw	40,0
+	dw	huatuan1_desc
+	db	20,3,0
+	db	0,0,0
+	dw	50,0
+	dw	huatuan2_desc
+	db	40,2,0
+	db	0,0,0
+	dw	60,0
+	dw	huatuan3_desc
+	db	50,3,0
+	db	5,0,0
+	dw	60,0
+	dw	huatuan4_desc
+	db	60,3,0
+	db	0,0,0
+	dw	70,0
+	dw	huatuan5_desc
+	db	70,3,0
+	db	10,0,0
+	dw	90,0
+	dw	huatuan6_desc
+	db	80,2,0
+	db	0,0,0
+	dw	100,0
+	dw	huatuan7_desc
+
+huatuan1_desc:
+	db	'$N使一招「山花爛漫」,手中$w划個圈子罩向$n',0
+huatuan2_desc:
+	db	'$N展眸輕笑,一式「春花解語」,輕飄飄地向$n的$l連擊數鞭',0
+huatuan3_desc:
+	db	'$N使一招「萬紫嫣紅」,鞭影錯落鞭勢雜踏,鞭梢刺向$n的$1',0
+huatuan4_desc:
+	db	'$N舉鞭過頂手持鞭梢,一式「花落流紅」,手中$w卷向$n',0
+huatuan5_desc:
+	db	'$N使一招「飛花逐蝶」,前鞭未收次鞭又至,一瞬間連抽十几鞭',0
+huatuan6_desc:
+	db	'$N使一招「花調無聲」,$w不帶一點風聲抽向$n,快得不可思議',0
+huatuan7_desc:
+	db	'$N手中$w抖得筆直,一招「花徑通幽」直刺向$n,鞭到中途突然轉向斜刺',0
+
+;------------------------------------------------------------------
+;{lvl type 0}:{ap dp pp}:{damage force}:{action}
+;------------------------------------------------------------------
+liu_addr:
+	db	7,0	;num attr
+	db	0,1,0
+	db	0,0,0
+	dw	20,0
+	dw	liu1_desc
+	db	20,1,0
+	db	0,0,0
+	dw	40,0
+	dw	liu2_desc
+	db	40,2,0
+	db	5,0,0
+	dw	40,0
+	dw	liu3_desc
+	db	50,1,0
+	db	0,0,0
+	dw	50,0
+	dw	liu4_desc
+	db	60,1,0
+	db	0,0,0
+	dw	60,0
+	dw	liu5_desc
+	db	70,1,0
+	db	0,0,0
+	dw	65,0
+	dw	liu6_desc
+	db	80,1,0
+	db	0,0,0
+	dw	70,0
+	dw	liu7_desc
+
+liu1_desc:
+	db	'$N使一招「春風拂人醉」,手中$w輕飄飄地向$n的$l斬去',0
+liu2_desc:
+	db	'$N輕舒玉手,$w隨著一招「遠山伴人痴」由下而上撩往$n的$l',0
+liu3_desc:
+	db	'$N身形微轉,一招「飛花逐人香」$w刀光不定,刺向$n的$l',0
+liu4_desc:
+	db	'$N使一招「柳葉隨人笑」,迅捷無倫地劈向$n的$l',0
+liu5_desc:
+	db	'$N手中$w顫動,一招「倩影惹人憐」往$n的$l斜斜砍出',0
+liu6_desc:
+	db	'$N提刀輕舉,一招「蘆雪碎人影」劈向$n$l',0
+liu7_desc:
+	db	'$N移步側身,使一招「彩蝶灼人衣」刀光閃閃斬向$n的$l',0
+
+;------------------------------------------------------------------
+;{lvl type 0}:{ap dp pp}:{damage force}:{action}
+;------------------------------------------------------------------
+meihua_addr:
+	db	8,0	;num attr
+	db	0,3,0
+	db	0,0,0
+	dw	0,80
+	dw	meihua1_desc
+	db	0,3,0
+	db	0,0,0
+	dw	0,60
+	dw	meihua2_desc
+	db	0,3,0
+	db	0,0,0
+	dw	0,0
+	dw	meihua3_desc
+	db	0,5,0
+	db	0,0,0
+	dw	0,100
+	dw	meihua4_desc
+	db	0,3,0
+	db	0,0,0
+	dw	0,90
+	dw	meihua5_desc
+	db	0,0,0
+	db	0,0,0
+	dw	0,150
+	dw	meihua6_desc
+	db	0,5,0
+	db	0,0,0
+	dw	0,60
+	dw	meihua7_desc
+	db	0,0,0
+	db	0,0,0
+	dw	0,120
+	dw	meihua8_desc
+
+meihua1_desc:
+	db	'$N使一招「輕解羅裳」,對准$n的$l輕飄飄的掃去',0
+meihua2_desc:
+	db	'$N揚起右手,一招「獨上蘭舟」便往$n的$l拍去',0
+meihua3_desc:
+	db	'$N左手虛晃,右手「月滿西樓」往$n的$l擊出',0
+meihua4_desc:
+	db	'$N左手微分,右手一長使出一招「雁字回時」,抓向$n的$l',0
+meihua5_desc:
+	db	'$N倏地一個轉身,雙手一挑「一種相思」直摜$n$l',0
+meihua6_desc:
+	db	'$N左手虛晃,右掌飄飄,一招「兩處閑愁」擊向$n$l',0
+meihua7_desc:
+	db	'$N右手在$n$l划過,隨後一招「才下眉頭」左手又向同一方位抓到',0
+meihua8_desc:
+	db	'$N左手虛晃,右手握成拳,一招「卻上心頭」擊向$n前胸',0
+
+;------------------------------------------------------------------
+sanhua_addr:
+
+;------------------------------------------------------------------
+hexiang_addr:
+	db	6,0	;num attr
+	dw	hexiang1_desc
+	dw	hexiang2_desc
+	dw	hexiang3_desc
+	dw	hexiang4_desc
+	dw	hexiang5_desc
+	dw	hexiang6_desc
+hexiang1_desc:
+	db	'$n展動身法,一招「鶴舞白沙」閃了開去',0
+hexiang2_desc:
+	db	'$n一招「鶴舞九天」沖天而起,躍出丈外',0
+hexiang3_desc:
+	db	'$n使一招「梅妻鶴子」,腳下倒踩梅花樁一下繞到$N身后',0
+hexiang4_desc:
+	db	'$n斜身一讓,一招「乳鶴歸巢」斜飛數丈,腳一點地又飄了回來',0
+hexiang5_desc:
+	db	'$n一招「鶴影參云」,斜飛而起,半空中一個倒卷帘輕輕落下',0
+hexiang6_desc:
+	db	'$n一招「鶴隱南山」急向后退,直退出丈外,忽又如大鳥般疾扑而回',0
+
+;------------------------------------------------------------------
+jiaoyi_addr:
+
+;------------------------------------------------------------------
+;{lvl type 0}:{ap dp pp}:{damage force}:{action}
+;------------------------------------------------------------------
+pifeng_addr:
+	db	8,0	;num attr
+	db	0,3,0
+	db	0,0,0
+	dw	40,40
+	dw	pifeng1_desc
+	db	19,3,0
+	db	0,0,0
+	dw	40,80
+	dw	pifeng2_desc
+	db	29,3,0
+	db	0,0,0
+	dw	60,60
+	dw	pifeng3_desc
+	db	39,3,0
+	db	0,0,0
+	dw	80,40
+	dw	pifeng4_desc
+	db	49,3,0
+	db	0,0,0
+	dw	80,60
+	dw	pifeng5_desc
+	db	59,3,0
+	db	5,-10,0
+	dw	120,20
+	dw	pifeng6_desc
+	db	69,2,0
+	db	10,0,0
+	dw	80,0
+	dw	pifeng7_desc
+	db	79,3,0
+	db	5,0,-15
+	dw	130,0
+	dw	pifeng8_desc
+
+pifeng1_desc:
+	db	'$N一招「披風帶雨」,手中$w摟頭蓋頂砸向$n',0
+pifeng2_desc:
+	db	'$N使一招「細雨斜風」,舞動$w斜肩帶背擊向$n$1',0
+pifeng3_desc:
+	db	'$N手中$w一挺,一招「八面來風」連出八杖,杖杖不離$n$1',0
+pifeng4_desc:
+	db	'$N招式大開大闔,一式「潑墨寫意」連消帶打砸向$n',0
+pifeng5_desc:
+	db	'$N一招「亂石嶙峋」,手中$w波波折折地攻向$n',0
+pifeng6_desc:
+	db	'$N手握杖尾,$w自背后扳出,一招「斷砸山」帶動勁風揮向$n',0
+pifeng7_desc:
+	db	'$N手中$w一抖,竟單憑腕力點出「畫龍點睛」,杖尾刺向$n$1',0
+pifeng8_desc:
+	db	'$N一招「彎弓射雕」,手中$w脫手飛出,如箭矢般飛擊$n',0
+
+;------------------------------------------------------------------
+;{lvl type 0}:{ap dp pp}:{damage force}:{action}
+;------------------------------------------------------------------
+taizu_addr:
+	db	6,0	;num attr
+	db	0,3,0
+	db	5,0,0
+	dw	0,80
+	dw	taizu1_desc
+	db	0,3,0
+	db	0,0,0
+	dw	0,60
+	dw	taizu2_desc
+	db	0,3,0
+	db	0,0,0
+	dw	0,40
+	dw	taizu3_desc
+	db	0,5,0
+	db	15,10,10
+	dw	0,100
+	dw	taizu4_desc
+	db	0,3,0
+	db	0,0,0
+	dw	0,70
+	dw	taizu5_desc
+	db	0,0,0
+	db	10,0,0
+	dw	0,50
+	dw	taizu6_desc
+
+taizu1_desc:
+	db	'$N雙臂直上直下連續三擊,正合「擊鼓三通」之拳理',0
+taizu2_desc:
+	db	'$N一招「帝斬白蛇」,右拳變掌向$n$1橫掃過去',0
+taizu3_desc:
+	db	'$N一招「沖鋒陷陣」,兩拳虎口相對猛力撞向$n',0
+taizu4_desc:
+	db	'$N坐馬沉腰,沉肩發力,一招「暮鼓晨鐘」,拳勁大得異乎尋常',0
+taizu5_desc:
+	db	'$N使一招「黃袍加身」,雙拳一立墊步擰腰打向$n',0
+taizu6_desc:
+	db	'$N左拳虛晃,右拳一招「黑虎偷心」直搗$n胸口',0
+
+;------------------------------------------------------------------
+tongji_addr:
+
+;------------------------------------------------------------------
+renshu_addr:
+
+;------------------------------------------------------------------
+;{lvl type 0}:{ap dp pp}:{damage force}:{action}
+;------------------------------------------------------------------
+wufa_addr:
+	db	5,0	;num attr
+	db	0,3,0
+	db	0,0,0
+	dw	0,40
+	dw	wufa1_desc
+	db	0,3,0
+	db	0,0,0
+	dw	0,40
+	dw	wufa2_desc
+	db	0,3,0
+	db	0,0,0
+	dw	0,30
+	dw	wufa3_desc
+	db	0,3,0
+	db	0,0,0
+	dw	0,20
+	dw	wufa4_desc
+	db	0,3,0
+	db	0,0,0
+	dw	0,60
+	dw	wufa5_desc
+
+wufa1_desc:
+	db	'$N一招「無法無天」,左手虛晃右拳直擊$n前胸',0
+wufa2_desc:
+	db	'$N右拳一立,左拳一招「無法無章」竟不按常理反向揮出',0
+wufa3_desc:
+	db	'$N一招「無依無據」雙拳連環擊向$n$1',0
+wufa4_desc:
+	db	'$N哈哈大笑,笑聲中一招「無法無規」雙拳分擊$n右腦與后臀,實是怪異',0
+wufa5_desc:
+	db	'$N一招「無章可尋」,左拳后發先至右拳先發后至,齊向$n襲來',0
+
+;------------------------------------------------------------------
+wuying_addr:
+	db	6,0	;num attr
+	dw	wuying1_desc
+	dw	wuying2_desc
+	dw	wuying3_desc
+	dw	wuying4_desc
+	dw	wuying5_desc
+	dw	wuying6_desc
+wuying1_desc:
+	db	'$n一招「無影無蹤」倏地閃在一旁',0
+wuying2_desc:
+	db	'$n身形急轉,一招「暗無天日」繞到$N背后',0
+wuying3_desc:
+	db	'$n一招「移形換位」,不見邁步卻避到七尺之外',0
+wuying4_desc:
+	db	'$n高躥低伏,一式「半隱半現」一下子不見了身影',0
+wuying5_desc:
+	db	'$n一跺腳,一招「天魔出世」,一陣煙幕后隨即不知去向',0
+wuying6_desc:
+	db	'$n一招「無聲無息」,一扭身與周圍景色融成一體,$N竟不知如何是好',0
+
+;------------------------------------------------------------------
+;{lvl type 0}:{ap dp pp}:{damage force}:{action}
+;------------------------------------------------------------------
+pyidao_addr:
+	db	3,0	;num attr
+	db	0,1,0
+	db	0,0,0
+	dw	60,40
+	dw	pyidao1_desc
+	db	0,1,0
+	db	0,0,0
+	dw	80,50
+	dw	pyidao2_desc
+	db	0,1,0
+	db	0,0,0
+	dw	90,60
+	dw	pyidao3_desc
+
+pyidao1_desc:
+	db	'$N大喝一聲「牙！」,疾沖而至一刀平平地斬向$n胸前',0
+pyidao2_desc:
+	db	'兩人身形一合乍分,$N又喝道「角！」,間不容發之際劈出一刀',0
+pyidao3_desc:
+	db	'$N運氣暴喝「磷！」又是一刀從$n身后斜劈而至,實乃不可思議',0
+
+;------------------------------------------------------------------
+;{lvl type 0}:{ap dp pp}:{damage force}:{action}
+;------------------------------------------------------------------
+yidao_addr:
+	db	8,0	;num attr
+	db	0,1,0
+	db	0,0,0
+	dw	40,40
+	dw	yidao1_desc
+	db	20,1,0
+	db	-5,0,0
+	dw	50,50
+	dw	yidao2_desc
+	db	30,1,0
+	db	0,0,0
+	dw	50,60
+	dw	yidao3_desc
+	db	50,1,0
+	db	-10,0,0
+	dw	65,0
+	dw	yidao4_desc
+	db	60,1,0
+	db	-5,0,0
+	dw	80,0
+	dw	yidao5_desc
+	db	70,2,0
+	db	5,0,0
+	dw	50,0
+	dw	yidao6_desc
+	db	80,1,0
+	db	0,0,0
+	dw	90,0
+	dw	yidao7_desc
+	db	90,1,0
+	db	-5,0,0
+	dw	100,0
+	dw	yidao8_desc
+	dw	pyidao_addr
+
+yidao1_desc:
+	db	'$N雙手握刀,吐氣揚聲,一招「合氣斬」集中全身力氣斬向$n',0
+yidao2_desc:
+	db	'$N一招「風烈斬」,刀刃閃爍帶起一股旋風,直劈$n,竟勢不可擋',0
+yidao3_desc:
+	db	'$N忽地高高躍起,一招「落燕斬」從空中頭下腳上的向$n力劈',0
+yidao4_desc:
+	db	'$N一招「二角羅斬」,以刀划地,疾沖向$n,兩人身形交錯間一道刀光斜刺飛出',0
+yidao5_desc:
+	db	'$N刀光閃動,竟不看$n的武功來路,一式「弧光斬」在身前划一道光弧,竟后發先至',0
+yidao6_desc:
+	db	'$N手中$w忽然脫手飛擲,竟然是一招「烈風手里劍」,當作暗器擲了過來',0
+yidao7_desc:
+	db	'$N引刀向后,忽地翻為陽手,一招「櫻華斬」帶起漫天花雨由下而上斬向$n',0
+yidao8_desc:
+	db	'$N舉刀過頂,大喝一聲一招「裂地斬」卻砍在地上,$n正詫異間一道刀氣沿地而至',0
+
+;------------------------------------------------------------------
+;{lvl type 0}:{ap dp pp}:{damage force}:{action}
+;------------------------------------------------------------------
+ptaijij_addr:
+	db	3,0	;num attr
+	db	0,2,0
+	db	5,0,0
+	dw	150,0
+	dw	ptaijij1_desc
+	db	0,2,0
+	db	0,0,0
+	dw	180,0
+	dw	ptaijij2_desc
+	db	0,2,0
+	db	-5,0,0
+	dw	220,0
+	dw	ptaijij3_desc
+
+ptaijij1_desc:
+	db	'$N使出「三環套月」,左手撫劍把,右手托劍,劍尖閃動,一個圓弧向$n輕輕挑出',0
+ptaijij2_desc:
+	db	'然后$N移進一步,右手左招,左手右招,一劍接著揮出,不著一點停頓的痕跡',0
+ptaijij3_desc:
+	db	'緊接著$N手中劍又一次揮出,急點$n$1,這三劍劍勢相聯,劍氣相疊,劍意相同',0
+
+;------------------------------------------------------------------
+;{lvl type 0}:{ap dp pp}:{damage force}:{action}
+;------------------------------------------------------------------
+taijij_addr:
+	db	20,0	;num attr
+	db	0,2,0
+	db	-5,0,0
+	dw	20,0
+	dw	taijij1_desc
+	db	9,1,0
+	db	-10,5,0
+	dw	20,0
+	dw	taijij2_desc
+	db	19,2,0
+	db	-5,5,5
+	dw	20,0
+	dw	taijij3_desc
+	db	29,1,0
+	db	0,0,10
+	dw	30,0
+	dw	taijij4_desc
+	db	39,1,0
+	db	0,25,10
+	dw	30,0
+	dw	taijij5_desc
+	db	49,2,0
+	db	0,10,10
+	dw	30,20
+	dw	taijij6_desc
+	db	59,2,0
+	db	0,0,15
+	dw	40,0
+	dw	taijij7_desc
+	db	79,2,0
+	db	0,-5,0
+	dw	50,0
+	dw	taijij8_desc
+	db	89,2,0
+	db	5,-10,-10
+	dw	60,0
+	dw	taijij9_desc
+	db	99,1,0
+	db	5,0,0
+	dw	50,0
+	dw	taijij10_desc
+	db	109,2,0
+	db	0,0,0
+	dw	60,30
+	dw	taijij11_desc
+	db	119,1,0
+	db	0,0,5
+	dw	70,50
+	dw	taijij12_desc
+	db	129,1,0
+	db	0,5,5
+	dw	70,80
+	dw	taijij13_desc
+	db	139,2,0
+	db	0,15,0
+	dw	85,40
+	dw	taijij14_desc
+	db	149,2,0
+	db	5,-5,-5
+	dw	95,50
+	dw	taijij15_desc
+	db	159,2,0
+	db	0,-5,-5
+	dw	115,0
+	dw	taijij16_desc
+	db	169,2,0
+	db	10,-5,-5
+	dw	115,20
+	dw	taijij17_desc
+	db	179,2,0
+	db	0,0,15
+	dw	95,50
+	dw	taijij18_desc
+	db	189,2,0
+	db	5,10,0
+	dw	125,80
+	dw	taijij19_desc
+	db	199,2,0
+	db	15,-15,-15
+	dw	155,100
+	dw	taijij20_desc
+	dw	ptaijij_addr
+
+taijij1_desc:
+	db	'$N右腳向前一步,左膝提起,$w向前上方划出一招「宿鳥投林」,刺向$n的$1',0
+taijij2_desc:
+	db	'只見$N一反身,手中$w向前划了一個大弧,使一招「流星趕月」,回劈$n的$1',0
+taijij3_desc:
+	db	'$N提起左腿,轉身墊步,右腳跟進,一招「黃峰入洞」,$w中宮直進,刺向$n的$1',0
+taijij4_desc:
+	db	'$N跟進一招「燕子抄水」,$w自上而下划出一個大弧,平平地向$n的$1揮去',0
+taijij5_desc:
+	db	'$N擺一個左虛步,手中$w順勢划出一個整圓,一式「小魁星」撩向$n的$1',0
+taijij6_desc:
+	db	'$N左腳前進一步,右手$w一招「順水推舟」,劍勢綿綿,向前刺向$n的$1',0
+taijij7_desc:
+	db	'$N右腳后撤一步,一轉身,右手$w向后反擊,一招「大鵬展翅」,抹向$n的$1',0
+taijij8_desc:
+	db	'$N雙腳并步,身體立起,雙手持$w,一招「白猿獻果」,向前平平刺向$n的$l',0
+taijij9_desc:
+	db	'$N向前連跳兩步,一招「野馬跳澗」,$w向前平刺兩劍,點向$n的穴道',0
+taijij10_desc:
+	db	'$N右腳向前墊步,一招「海底撈月」,$w由上向后划一個大弧,向前撩向$n的下盤',0
+taijij11_desc:
+	db	'$N左腳踏實,右腳虛點,一招「仙人指路」,右手$w帶著一團劍花,逼向$n的$1',0
+taijij12_desc:
+	db	'$N微一凝神,一招「探海式」,右腳獨立,左膝提起,$w向前掄劈$n',0
+taijij13_desc:
+	db	'$N一招「右攔掃」,一招「左攔掃」,劍鋒平指,一氣呵成橫掃$n',0
+taijij14_desc:
+	db	'$N心神不亂,順手拔出腰間$w,一招太極劍法「圓轉如意」,斜斜划圈刺向$n',0
+taijij15_desc:
+	db	'$N向前跨上一步,左手劍訣,右手$w使出一式「指南針」,劍尖直刺$n的前胸',0
+taijij16_desc:
+	db	'$N一招「射雁式」,左腳躍步落地,$w回抽,不緩不急,反手勾向$n的$1',0
+taijij17_desc:
+	db	'$N一招「卻步抽劍」,左腳躍步落地,引$n進前,接著$w回抽,反手輕點$n$1',0
+taijij18_desc:
+	db	'$N右腿半屈般蹲,一招「如封似閉」,捏了個劍訣,劍尖虛指,轉身撩向$n的$1',0
+taijij19_desc:
+	db	'$N一招「燕子掠波」,$w自上而下划出一個大弧,平平地向$n揮去',0
+taijij20_desc:
+	db	'$N回身擰腰,右手虛抱,一招「撥云瞻日」,$w中宮直進,中正平和地刺向$n',0
+
+;------------------------------------------------------------------
+;{lvl type 0}:{ap dp pp}:{damage force}:{action}
+;------------------------------------------------------------------
+ptaijiq_addr:
+	db	2,0	;num attr
+	db	0,4,0
+	db	0,-10,-10
+	dw	0,550
+	dw	ptaijiq1_desc
+	db	0,4,0
+	db	0,-10,-10
+	dw	0,550
+	dw	ptaijiq2_desc
+
+ptaijiq1_desc:
+	db	'$N招式陰陽變化,忽地右拳翻出,左拳沉腰,發出太極剛勁,一式「搬攔錘」直向$n捶去',0
+ptaijiq2_desc:
+	db	'$N招式陰陽變化,忽地左拳翻出,右拳沉腰,發出太極剛勁,一式「指掌錘」直向$n捶去',0
+
+;------------------------------------------------------------------
+;{lvl type 0}:{ap dp pp}:{damage force}:{action}
+;------------------------------------------------------------------
+taijiq_addr:
+	db	18,0	;num attr
+	db	0,4,0
+	db	0,5,5
+	dw	0,20
+	dw	taijiq1_desc
+	db	10,2,0
+	db	0,5,5
+	dw	0,30
+	dw	taijiq2_desc
+	db	20,2,0
+	db	0,5,5
+	dw	0,30
+	dw	taijiq3_desc
+	db	40,4,0
+	db	0,10,10
+	dw	0,40
+	dw	taijiq4_desc
+	db	40,4,0
+	db	0,5,5
+	dw	0,40
+	dw	taijiq5_desc
+	db	60,4,0
+	db	0,10,10
+	dw	0,50
+	dw	taijiq6_desc
+	db	60,4,0
+	db	0,15,15
+	dw	0,50
+	dw	taijiq7_desc
+	db	70,4,0
+	db	0,5,5
+	dw	0,60
+	dw	taijiq8_desc
+	db	80,4,0
+	db	0,10,10
+	dw	0,60
+	dw	taijiq9_desc
+	db	90,4,0
+	db	0,0,0
+	dw	0,70
+	dw	taijiq10_desc
+	db	100,4,0
+	db	0,10,10
+	dw	0,80
+	dw	taijiq11_desc
+	db	110,4,0
+	db	0,0,0
+	dw	0,130
+	dw	taijiq12_desc
+	db	120,4,0
+	db	0,5,5
+	dw	0,180
+	dw	taijiq13_desc
+	db	130,4,0
+	db	0,5,5
+	dw	0,220
+	dw	taijiq14_desc
+	db	140,4,0
+	db	0,10,10
+	dw	0,250
+	dw	taijiq15_desc
+	db	150,4,0
+	db	0,5,5
+	dw	0,280
+	dw	taijiq16_desc
+	db	160,4,0
+	db	0,15,15
+	dw	0,350
+	dw	taijiq17_desc
+	db	170,4,0
+	db	0,10,10
+	dw	0,380
+	dw	taijiq18_desc
+	dw	ptaijiq_addr
+
+taijiq1_desc:
+	db	'$N接著一招「攬雀尾」,雙手划了個半圈,左陰右陽,按向$n的前胸',0
+taijiq2_desc:
+	db	'$N變招「提手上勢」,兩臂慢慢提起至胸前,左臂半環,右臂直伸,插向$n的左眼',0
+taijiq3_desc:
+	db	'$N單腳獨立,左手虛按,右手使一招「白鶴亮翅」,變拳成抓向$n的$1插去',0
+taijiq4_desc:
+	db	'$N右臂半環,左手內旋,一招「手揮琶琶」,十指虛張,緩緩揮向$n的左臂',0
+taijiq5_desc:
+	db	'$N右腿伸直,左手虛划,接著右臂外旋搬出一記「進步搬攔錘」擊向$n的左腳',0
+taijiq6_desc:
+	db	'$N右腳虛立,左手畫圈后撫,一招「高探馬」,右手圓轉向前,朝$n面門揮去',0
+taijiq7_desc:
+	db	'當下$N一招「斜飛勢」,將$n力量引偏,雙拳內划,合陰陽兩股勁力推向$n',0
+taijiq8_desc:
+	db	'$N左手變掌橫于胸前,右手握拳由肘下穿出,一招「肘底看錘」,錘向$n的襠部',0
+taijiq9_desc:
+	db	'$N左腳前踏半步,右手虛張使一招「海底針」,五指由下向上戳向$n的襠部',0
+taijiq10_desc:
+	db	'$N進步虛踏,雙手握拳划弧揮出,使一式「玉女穿梭」,順著$n手臂直上,打向$n',0
+taijiq11_desc:
+	db	'$N使出一招「云手」,左手高,右手低,一個圓圈已將$n全身套住,太極柔勁隨即發出',0
+taijiq12_desc:
+	db	'$N立半馬步,坐腿、松胯、旋腰、扣膝,力發于腰,一招「馬步靠」,靠向$n的前胸',0
+taijiq13_desc:
+	db	'$N雙手伸開,上身划出一個大圓弧,一招「轉身擺蓮」,將$n籠罩在重重太極圈中',0
+taijiq14_desc:
+	db	'$N腳踏七星方位,左虛右,雙拳交叉成十字,一招「進步七星」,向$n的右手推去',0
+taijiq15_desc:
+	db	'$N施出「轉身搬攔捶」,上體右轉,右拳由下向上經左臂內側搬向$n的前胸',0
+taijiq16_desc:
+	db	'$N來個「野馬分鬃」,轉向$n身后,右前左后,兩臂平伸在$n身上發勁一靠',0
+taijiq17_desc:
+	db	'$N左右手臂外旋變掌,兩手交叉,繼而左右分開,成半招「如封似閉」推向$n前胸',0
+taijiq18_desc:
+	db	'$N上體微右轉,屈膝坐胯,出招「十字手」,兩臂微內旋,分別向$n體兩側划弧發掌',0
+
+;------------------------------------------------------------------
+taijig_addr:
+
+;------------------------------------------------------------------
+wanliu_addr:
+	db	5,0	;num attr
+	dw	wanliu1_desc
+	dw	wanliu2_desc
+	dw	wanliu3_desc
+	dw	wanliu4_desc
+	dw	wanliu5_desc
+wanliu1_desc:
+	db	'只見$n一招「白鶴沖天」,身體向上筆直地縱起丈余,躲過了$N這一招',0
+wanliu2_desc:
+	db	'$n一個「鷂子翻身」,向后縱出數丈之遠,避開了$N的凌厲攻勢',0
+wanliu3_desc:
+	db	'$n使出「大鵬展翅」,向一旁飄然縱出,輕輕著地',0
+wanliu4_desc:
+	db	'$n一招「溪流歸海」,一個搶步跨出數尺,避開$N這招',0
+wanliu5_desc:
+	db	'$n使一招「葉落歸根」,上半身急向后仰,于間不容發之際閃了開去',0
+
+;------------------------------------------------------------------
+;{lvl type 0}:{ap dp pp}:{damage force}:{action}
+;------------------------------------------------------------------
+xuanxu_addr:
+	db	6,0	;num attr
+	db	0,1,0
+	db	0,0,0
+	dw	30,0
+	dw	xuanxu1_desc
+	db	0,1,0
+	db	0,0,0
+	dw	40,0
+	dw	xuanxu2_desc
+	db	0,1,0
+	db	5,0,0
+	dw	30,0
+	dw	xuanxu3_desc
+	db	0,1,0
+	db	0,0,0
+	dw	45,0
+	dw	xuanxu4_desc
+	db	0,1,0
+	db	5,0,0
+	dw	50,0
+	dw	xuanxu5_desc
+	db	0,1,0
+	db	10,0,0
+	dw	40,0
+	dw	xuanxu6_desc
+
+xuanxu1_desc:
+	db	'$N刀鋒斜引,身體躍起丈許,一招「劈風展翅」,手中的$w向$n橫劈過去',0
+xuanxu2_desc:
+	db	'$N一招「風拂山崗」,手中$w向$n的下盤划去,招未使老,忽又直挑其$1',0
+xuanxu3_desc:
+	db	'$N斜跨兩步,搶到$n左側,一招「抽刀斷水」,自左向右平平橫掃$n的$1',0
+xuanxu4_desc:
+	db	'$N一招「撥云見日」,向$n虛砍一刀,刀刃忽又轉向$n的$1砍去',0
+xuanxu5_desc:
+	db	'$N身隨刀進,青光閃躍,一招「蒼鷹望月」,半途刀鋒兜了個半圓,斜劈$n的右肩',0
+xuanxu6_desc:
+	db	'$N陡然身行飛起,一招「滿天飛雪」,舞出萬道刀光,向$n的$1掠去',0
+
+;------------------------------------------------------------------
+taxue_addr:
+	db	6,0	;num attr
+	dw	taxue1_desc
+	dw	taxue2_desc
+	dw	taxue3_desc
+	dw	taxue4_desc
+	dw	taxue5_desc
+	dw	taxue6_desc
+taxue1_desc:
+	db	'$n一招「夕陽殘雪」輕輕巧巧地避了開去',0
+taxue2_desc:
+	db	'只見$n身影一晃,一式「開陽薄霧」早已避在七尺之外',0
+taxue3_desc:
+	db	'$n使出「信步閑庭」,輕輕松松地閃過',0
+taxue4_desc:
+	db	'$n左足一點,一招「萬里雪飄」騰空而起,避了開去',0
+taxue5_desc:
+	db	'可是$n使一招「踏雪無痕」,身子輕輕飄了開去',0
+taxue6_desc:
+	db	'$n身影微動,已經藉一招「雪影無蹤」輕輕閃過',0
+
+;------------------------------------------------------------------
+xueshang_addr:
+
+;------------------------------------------------------------------
+;{lvl type 0}:{ap dp pp}:{damage force}:{action}
+;------------------------------------------------------------------
+xueshan0_addr:
+	db	4,0	;num attr
+	db	0,2,0
+	db	0,0,0
+	dw	20,0
+	dw	xueshan01_desc
+	db	0,2,0
+	db	0,0,0
+	dw	20,0
+	dw	xueshan02_desc
+	db	0,1,0
+	db	0,0,0
+	dw	25,0
+	dw	xueshan03_desc
+	db	0,1,0
+	db	0,0,0
+	dw	20,0
+	dw	xueshan04_desc
+
+xueshan01_desc:
+	db	'$N雙手握劍,一招「朝天式」奮力刺向$n的上盤',0
+xueshan02_desc:
+	db	'$N使一招「望月式」,撤劍擰身,翻身直刺$n的中盤',0
+xueshan03_desc:
+	db	'$N大喝一聲,一招「切藕式」,竟以劍作刀,猛力斜劈而下',0
+xueshan04_desc:
+	db	'$N劍尖斜指,舞個劍花,忽地一招「搶地式」,反挑$n的下盤',0
+
+;------------------------------------------------------------------
+;{lvl type 0}:{ap dp pp}:{damage force}:{action}
+;------------------------------------------------------------------
+xueshanj_addr:
+	db	10,0	;num attr
+	db	0,2,0
+	db	0,0,0
+	dw	30,0
+	dw	xueshanj1_desc
+	db	30,2,0
+	db	2,0,0
+	dw	40,0
+	dw	xueshanj2_desc
+	db	40,2,0
+	db	5,0,0
+	dw	45,0
+	dw	xueshanj3_desc
+	db	60,1,0
+	db	3,0,0
+	dw	50,0
+	dw	xueshanj4_desc
+	db	70,2,0
+	db	5,0,0
+	dw	50,0
+	dw	xueshanj5_desc
+	db	80,1,0
+	db	7,0,0
+	dw	60,0
+	dw	xueshanj6_desc
+	db	95,2,0
+	db	7,0,0
+	dw	60,0
+	dw	xueshanj7_desc
+	db	90,2,0
+	db	5,0,0
+	dw	80,0
+	dw	xueshanj8_desc
+	db	110,2,0
+	db	8,0,0
+	dw	80,0
+	dw	xueshanj9_desc
+	db	130,2,0
+	db	10,0,0
+	dw	90,0
+	dw	xueshanj10_desc
+
+xueshanj1_desc:
+	db	'$N腰身微躬,$w斜指,乃是七十二路雪山劍法的起手式「老梅迎客」',0
+xueshanj2_desc:
+	db	'$N劍尖倏地翻上,斜斜刺向$n$1,正是雪山劍法中的一招「老枝橫斜」',0
+xueshanj3_desc:
+	db	'$N忽地發足急奔,直沖到$n面前,電光火時間一招「明駝駿足」猛地刺出',0
+xueshanj4_desc:
+	db	'$N劍光閃動,一招「云橫西嶺」,一片劍幕斜斜罩向$n',0
+xueshanj5_desc:
+	db	'$N橫劍胸前,忽地一招「明月羌笛」,劍帶笛音,直刺$n$1',0
+xueshanj6_desc:
+	db	'$N一招「暗香疏影」,劍式錯落,劍刃若有若無的斜削過來',0
+xueshanj7_desc:
+	db	'$N,搶上三步,一式「雪泥鴻爪」挺劍刺出,誰料中途突然變招,帶轉劍鋒,斜削敵喉',0
+xueshanj8_desc:
+	db	'$N一招「月色昏黃」,使得若有若無,蒙蒙朧朧,當真是得了雪山劍法的神髓',0
+xueshanj9_desc:
+	db	'$N橫劈斜刺,一瞬間不知刺出多少劍,這招「風沙莽莽」真有天地變色之勢',0
+xueshanj10_desc:
+	db	'$N一招「梅雪爭春」,劍尖劍鋒齊用,劍尖是雪點,劍鋒乃梅枝,向$n錯落攻來',0
+
+;------------------------------------------------------------------
+;{lvl type 0}:{ap dp pp}:{damage force}:{action}
+;------------------------------------------------------------------
+xueying_addr:
+	db	8,0	;num attr
+	db	0,3,0
+	db	0,0,0
+	dw	0,110
+	dw	xueying1_desc
+	db	19,3,0
+	db	0,0,0
+	dw	0,120
+	dw	xueying2_desc
+	db	39,3,0
+	db	5,0,0
+	dw	0,150
+	dw	xueying3_desc
+	db	60,1,0
+	db	10,0,0
+	dw	0,150
+	dw	xueying4_desc
+	db	70,3,0
+	db	5,0,0
+	dw	0,180
+	dw	xueying5_desc
+	db	85,3,0
+	db	5,-5,0
+	dw	0,180
+	dw	xueying6_desc
+	db	95,3,0
+	db	0,0,0
+	dw	0,200
+	dw	xueying7_desc
+	db	110,3,0
+	db	10,-5,-5
+	dw	0,250
+	dw	xueying8_desc
+
+xueying1_desc:
+	db	'$N一招「長者折梅」,雙掌簸張,夾著一陣寒氣直取$n$1',0
+xueying2_desc:
+	db	'$N一招「撥云見日」,左掌划個圈子,右手變掌成抓,倏地從圈中擊出',0
+xueying3_desc:
+	db	'$N使一招「漫天飛雪」,雙掌上下飛舞,夾雜著冰雪之勢直取$n咽喉',0
+xueying4_desc:
+	db	'$N逆運雪山心,法臉露笑容,一招「冰谷初陽」從不可思議的角度抓向$n',0
+xueying5_desc:
+	db	'$N一招「飛雪如虹」,忽地轉到$n身后,直取$n背心靈台穴',0
+xueying6_desc:
+	db	'$N左手成鷹爪右手成鶴啄,忽地右手翻為虎爪左手變為龍形,正是那招「風翻云變」',0
+xueying7_desc:
+	db	'$N展動身形使出「雪落無聲」,高高躍起,輕飄飄地一掌擊向$n',0
+xueying8_desc:
+	db	'$N雙掌變得雪白,一招「冰封地徹」攻向$n,一時間$n上盤七處要穴堪憂',0
+
+
+;------------------------------------------------------------------
+;{lvl type 0}:{ap dp pp}:{damage force}:{action}
+;------------------------------------------------------------------
+eling_dao_addr:
+	db	6,0	;num attr
+	db	0,1,0
+	db	0,0,0
+	dw	40,0
+	dw	eling_dao1_desc
+	db	0,1,0
+	db	0,0,0
+	dw	50,0
+	dw	eling_dao2_desc
+	db	0,1,0
+	db	5,0,0
+	dw	60,0
+	dw	eling_dao3_desc
+	db	0,1,0
+	db	5,0,0
+	dw	40,0
+	dw	eling_dao4_desc
+	db	0,1,0
+	db	5,0,0
+	dw	50,0
+	dw	eling_dao5_desc
+	db	0,1,0
+	db	10,0,0
+	dw	80,0
+	dw	eling_dao6_desc
+
+eling_dao1_desc:
+	db	'$N一招「泥潭霧沼」，刀勢變幻直取$n的$1',0
+eling_dao2_desc:
+	db	'$N手中$w橫掃，一招「靈鱷擺尾」砍向$n$1',0
+eling_dao3_desc:
+	db	'$N手中$w晃動，一式「云龍三現」向$n連砍三刀',0
+eling_dao4_desc:
+	db	'$N使一招「懶鱷翻身」，手中$w一翻，刀口向上向$n直刺過去',0
+eling_dao5_desc:
+	db	'$N一招「鋸齒裂」，摟頭蓋頂將手中$w向$n直劈下來',0
+eling_dao6_desc:
+	db	'$N大喝一聲，手中$w脫手飛擲而出，正是一招「江龍在天」',0
+
+;------------------------------------------------------------------
+;{lvl type 0}:{ap dp pp}:{damage force}:{action}
+;------------------------------------------------------------------
+hou_quan_addr:
+	db	6,0	;num attr
+	db	0,3,0
+	db	0,0,0
+	dw	0,40
+	dw	hou_quan1_desc
+	db	0,5,0
+	db	5,5,5
+	dw	0,40
+	dw	hou_quan2_desc
+	db	0,3,0
+	db	0,0,0
+	dw	0,50
+	dw	hou_quan3_desc
+	db	0,3,0
+	db	0,10,10
+	dw	0,40
+	dw	hou_quan4_desc
+	db	0,3,0
+	db	0,0,0
+	dw	0,90
+	dw	hou_quan5_desc
+	db	0,3,0
+	db	10,0,0
+	dw	0,60
+	dw	hou_quan6_desc
+
+hou_quan1_desc:
+	db	'$N一招「白猿獻果」，雙拳并舉，猛擊向$n的$1',0
+hou_quan2_desc:
+	db	'$N曲膝團背，一招「葉底偷桃」，自下而上直取$n的胯下',0
+hou_quan3_desc:
+	db	'$N使一招「靈猿出洞」，合身扑向$n，隨即一拳搗向$n的$1',0
+hou_quan4_desc:
+	db	'$N沉肩垂肘，一招「火中取栗」雙臂交錯向$n急攻數拳',0
+hou_quan5_desc:
+	db	'$N一招「朝三暮四」，左拳虛擊三招，右拳翻出向$n猛擊四拳',0
+hou_quan6_desc:
+	db	'$N一招「朝三暮四」，右拳虛擊四招，左拳翻出向$n猛擊三拳',0
+
+;------------------------------------------------------------------
+;{lvl type 0}:{ap dp pp}:{damage force}:{action}
+;------------------------------------------------------------------
+menghu_quan_addr:
+	db	11,0	;num attr
+	db	0,3,0
+	db	5,-5,-5
+	dw	0,100
+	dw	menghu_quan1_desc
+	db	19,3,0
+	db	5,0,0
+	dw	0,120
+	dw	menghu_quan2_desc
+	db	39,4,0
+	db	8,-5,-5
+	dw	0,120
+	dw	menghu_quan3_desc
+	db	49,1,0
+	db	8,-5,-5
+	dw	0,150
+	dw	menghu_quan4_desc
+	db	69,3,0
+	db	5,-10,-10
+	dw	0,180
+	dw	menghu_quan5_desc
+	db	79,3,0
+	db	10,-5,-5
+	dw	0,200
+	dw	menghu_quan6_desc
+	db	89,3,0
+	db	10,-10,-10
+	dw	0,240
+	dw	menghu_quan7_desc
+	db	99,4,0
+	db	2,-5,-5
+	dw	0,240
+	dw	menghu_quan8_desc
+	db	109,4,0
+	db	5,-5,-5
+	dw	0,260
+	dw	menghu_quan9_desc
+	db	119,3,0
+	db	10,-10,-10
+	dw	0,280
+	dw	menghu_quan10_desc
+	db	129,3,0
+	db	15,-12,-12
+	dw	0,320
+	dw	menghu_quan11_desc
+
+menghu_quan1_desc:
+	db	'$N一式「虎膝擊」，左膝剛至右膝又到，竟欲將$n擊飛',0
+menghu_quan2_desc:
+	db	'$N急退几步，忽地一招「惡虎翻身」，返身兩拳擊向$n的$1',0
+menghu_quan3_desc:
+	db	'$N一招「猛虎硬上山」，一拳擊向$n，氣勢洶涌，莫可抵御',0
+menghu_quan4_desc:
+	db	'$N雙拳交錯，一招「猛虎剪手」奮力擊出，直欲將$n剪為兩段',0
+menghu_quan5_desc:
+	db	'$N一招「黃金之踵落」，高高躍起，一腿疾踢向$n的$1，破空之聲大作',0
+menghu_quan6_desc:
+	db	'$N使一招「惡虎攔路」，封住$n全部退路，緊跟著一拳當胸打到',0
+menghu_quan7_desc:
+	db	'$N虎吼一聲，使一招「猛虎上升拳」，肩肘腕胯膝竟無一處不可傷敵',0
+menghu_quan8_desc:
+	db	'$N暗運真氣，使一招「龍虎破」，攜一股灼熱內力向$n猛擊而來',0
+menghu_quan9_desc:
+	db	'$N一式「死亡旋風」，將一股強勁內力形成漩渦，呼嘯向$n擊去',0
+menghu_quan10_desc:
+	db	'$N使一招「猛虎擺尾」，轉身踢腿，一腿接一腿向$n下盤猛攻八招',0
+menghu_quan11_desc:
+	db	'$N呼喝一聲，一招「虎烈殺」拳肘齊施，如狂風暴雨般向$n連攻十六拳',0
+
+;------------------------------------------------------------------
+wuqin_xi_addr:
+	db	5,0	;num attr
+	dw	wuqin_xi1_desc
+	dw	wuqin_xi2_desc
+	dw	wuqin_xi3_desc
+	dw	wuqin_xi4_desc
+	dw	wuqin_xi5_desc
+wuqin_xi1_desc:
+	db	'$n一招「鹿鳴于野」，腳步輕盈于漫不經心間閃過',0
+wuqin_xi2_desc:
+	db	'$n一招「猿戲山林」，身形縱躍間$N的攻擊全部落空',0
+wuqin_xi3_desc:
+	db	'$n腳步沉重卻不顯滯澀，一招「熊游野谷」早避了開去',0
+wuqin_xi4_desc:
+	db	'$n一式「虎嘯群山」聲震四野，$N一呆之下竟不知如何攻擊',0
+wuqin_xi5_desc:
+	db	'$n雙臂一振拔身而起，一招「鳥翔荒嶺」早躍出丈外',0
+
+;------------------------------------------------------------------
+;{lvl type 0}:{ap dp pp}:{damage force}:{action}
+;------------------------------------------------------------------
+yingzhua_gong_addr:
+	db	9,0	;num attr
+	db	0,5,0
+	db	5,0,0
+	dw	0,50
+	dw	yingzhua_gong1_desc
+	db	19,5,0
+	db	5,0,0
+	dw	0,60
+	dw	yingzhua_gong2_desc
+	db	39,5,0
+	db	0,0,0
+	dw	0,80
+	dw	yingzhua_gong3_desc
+	db	49,5,0
+	db	5,0,0
+	dw	0,90
+	dw	yingzhua_gong4_desc
+	db	59,5,0
+	db	8,0,0
+	dw	0,100
+	dw	yingzhua_gong5_desc
+	db	69,3,0
+	db	8,0,0
+	dw	0,120
+	dw	yingzhua_gong6_desc
+	db	79,5,0
+	db	5,0,0
+	dw	0,130
+	dw	yingzhua_gong7_desc
+	db	89,5,0
+	db	10,0,0
+	dw	0,150
+	dw	yingzhua_gong8_desc
+	db	99,4,0
+	db	15,0,0
+	dw	0,200
+	dw	yingzhua_gong9_desc
+
+yingzhua_gong1_desc:
+	db	'$N使一招「蒼鷹探爪」，雙爪交錯連環抓向$n的$1',0
+yingzhua_gong2_desc:
+	db	'$N一式「雄鷹望月」，弓步擰身反手一爪抓向$n的$1',0
+yingzhua_gong3_desc:
+	db	'$N伏地滑行，一式「撥云瞻日」，上手襲向膻中大穴，下手反抓$n的襠部',0
+yingzhua_gong4_desc:
+	db	'$N騰空而起，半空中一個筋斗，一式「凶鷹逐兔」猛抓$n的$l',0
+yingzhua_gong5_desc:
+	db	'$N單腿直立，雙臂平伸，一式「雄鷹展翅」，雙爪一前一后抓向$n',0
+yingzhua_gong6_desc:
+	db	'$N雙爪交錯上舉，使一式「迎風振翼」，分別襲向$n左右腋空門',0
+yingzhua_gong7_desc:
+	db	'$N使一招「鷹擊長空」，身形斗然而起，雙爪凌空抓向$n',0
+yingzhua_gong8_desc:
+	db	'$N一招「錯骨擒拿」，手臂暴漲一尺，右爪翻出已經搭上$n的$1',0
+yingzhua_gong9_desc:
+	db	'$N一招「鷹揚萬里」，翻爪成掌，一股雄混無比的氣流直襲$n的$1',0
+
+;------------------------------------------------------------------
+banruo_addr:
+
+;------------------------------------------------------------------
+lingfu_shenfa_addr:
+	db	5,0	;num attr
+	dw	lingfu_shenfa1_desc
+	dw	lingfu_shenfa2_desc
+	dw	lingfu_shenfa3_desc
+	dw	lingfu_shenfa4_desc
+	dw	lingfu_shenfa5_desc
+lingfu_shenfa1_desc:
+	db	'$n一招「風雷激兌」，騰空而起從容避開',0
+lingfu_shenfa2_desc:
+	db	'$n腳步迅速，一招「地火明夷」斜次里閃開',0
+lingfu_shenfa3_desc:
+	db	'$n一招「陰陽寶鑒」，身法變幻閃在一旁',0
+lingfu_shenfa4_desc:
+	db	'$n暗運三味真火，一招「靈鴉鑽焰」借火光躍開數丈',0
+lingfu_shenfa5_desc:
+	db	'$n潛用元神，一招「弱水玄冰」遠遠避開',0
+
+;------------------------------------------------------------------
+;{lvl type 0}:{ap dp pp}:{damage force}:{action}
+;------------------------------------------------------------------
+tianshi_zhang_addr:
+	db	6,0	;num attr
+	db	0,3,0
+	db	0,0,0
+	dw	0,40
+	dw	tianshi_zhang1_desc
+	db	0,3,0
+	db	0,0,0
+	dw	0,30
+	dw	tianshi_zhang2_desc
+	db	0,3,0
+	db	0,0,0
+	dw	0,40
+	dw	tianshi_zhang3_desc
+	db	0,5,0
+	db	0,0,0
+	dw	0,30
+	dw	tianshi_zhang4_desc
+	db	0,3,0
+	db	0,0,0
+	dw	0,20
+	dw	tianshi_zhang5_desc
+	db	0,0,0
+	db	0,0,0
+	dw	0,50
+	dw	tianshi_zhang6_desc
+
+tianshi_zhang1_desc:
+	db	'$N一招「天師捉鬼」，合身扑上向$n就是一掌',0
+tianshi_zhang2_desc:
+	db	'$N使一招「鐘馗嫁妹」，順勢一掌擊向$n的$1',0
+tianshi_zhang3_desc:
+	db	'$N雙掌一分，一招「法眼陰陽」左右齊襲$n',0
+tianshi_zhang4_desc:
+	db	'$N左掌一招，一式「回頭是岸」右掌反鉤$n的$1',0
+tianshi_zhang5_desc:
+	db	'$N雙掌搖動，使一招「天堂無路」，連攻$n上盤',0
+tianshi_zhang6_desc:
+	db	'$N抽身撤步，使一招「地獄有門」，出腿踢向$n下盤',0
+;------------------------------------------------------------------
+guyi_addr:
+;------------------------------------------------------------------

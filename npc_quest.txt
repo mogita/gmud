@@ -1,0 +1,388 @@
+	include	h/id.h
+	
+	public	npc_id_tbl
+	public	npc_quest_tbl
+	
+npc_id_tbl:
+	db	DAODE_NPC
+	db	LIBAI_NPC
+	db	XUEBAO_NPC
+	db	GUEST_NPC
+	db	AQING_NPC
+	db	GONGZI_NPC
+	db	BOY_NPC
+	db	COOKER_NPC
+	db	HEXI_NPC
+	db	SHUTONG_NPC
+	db	TAILOR1_NPC
+	db	TAILOR2_NPC
+	db	WAITER_NPC
+	db	YANSHANG_NPC
+	db	PINGASI_NPC
+	db	SIQI_NPC
+	db	XIAOHONG_NPC
+	db	LANGREN2_NPC
+	db	TAILANG_NPC
+	db	SHISHU_NPC
+
+	db	FLOWER_NPC
+	db	GELANGTAI_NPC
+	db	HETIESHOU_NPC
+	db	PINGYIZHI_NPC
+	db	SELLER_NPC
+	db	TUFU_NPC
+	db	ZAHUOFAN_NPC
+	db	CHAHUA_NPC
+	db	FULAI_NPC
+	db	KILLER_NPC
+	db	NONE_NPC
+
+npc_quest_tbl:
+daode:
+	dw	daode_msg
+	db	0ffh,0ffh,0ffh
+libai:
+	dw	libai_msg
+	db	0ffh,0ffh,0ffh
+xuebao:
+	dw	xuebao_msg
+	db	0ffh,0ffh,0ffh
+guest:
+	dw	guest_msg
+	db	0ffh,0ffh,0ffh
+aqing:		
+	dw	aqing_msg
+	db	0ffh,0ffh,0ffh
+gongzi:
+	dw	gongzi_msg
+	db	WHITE_DOUFU,18,FANCY_SKIRT
+boy:
+	dw	boy_msg
+	db	TANG_HULU,2,GLASSES
+cooker:
+	dw	cooker_msg
+	db	MEAT,1,KITCHEN_KNIFE
+hexi:
+	dw	hexi_msg
+	db	FISH,30,QINGFENG_SWORD
+shutong:
+	dw	shutong_msg
+	db	0ffh,0ffh,0ffh
+tailor1:
+	dw	tailor1_msg
+	db	0ffh,0ffh,0ffh
+tailor2:
+	dw	tailor2_msg
+	db	GLASSES,1,FINE_CLOTH
+waiter:
+	dw	waiter_msg
+	db	0ffh,0ffh,0ffh
+yanshang:
+	dw	yanshang_msg
+	db	DAN,1,GOLD_ARMOR
+pingasi:
+	dw	pingasi_msg
+	db	YELLOW_PAPER,1,HAND_BOOK
+siqi:
+	dw	siqi_msg
+	db	0ffh,0ffh,0ffh
+xiaohong:
+	dw	xiaohong_msg
+	db	XIAO,1,RED_FUCHEN
+langren2:
+	dw	langren2_msg
+	db	0ffh,0ffh,0ffh
+tailang:
+	dw	tailang_msg
+	db	BAOZI,10,BLADE_BOOK
+shishu:
+	dw	shishu_msg
+	db	BRUSH,1,FORCE_BOOK
+
+
+flower
+	dw	flower_msg
+	db	0ffh,0ffh,0ffh
+gelangtai
+	dw	gelangtai_msg
+	db	0ffh,0ffh,0ffh
+hetieshou
+	dw	hetieshou_msg
+	db	0ffh,0ffh,0ffh
+pingyizhi
+	dw	pingyizhi_msg
+	db	0ffh,0ffh,0ffh
+seller
+	dw	seller_msg
+	db	0ffh,0ffh,0ffh
+tufu
+	dw	tufu_msg
+	db	0ffh,0ffh,0ffh
+zahuofan
+	dw	zahuofan_msg
+	db	0ffh,0ffh,0ffh
+chahua
+	dw	chahua_msg
+	db	0ffh,0ffh,0ffh
+fulai
+	dw	fulai_msg
+	db	0ffh,0ffh,0ffh
+kill
+	dw	killer_msg
+	db	0ffh,0ffh,0ffh
+
+;------------------------msg
+	if	scode
+daode_msg:
+	db	2
+	db	'善恶常在一念之间,施主要好生把握.',0,0
+	db	'色即是空,空即是色.',0,0
+libai_msg:
+	db	1
+	db	'人生得意须尽欢,莫使金樽空对月.',0,0
+xuebao_msg:
+	db	1
+	db	'&$$^&^^(^(',0,0
+guest_msg:
+	db	2
+	db	'听说有一个六芒星阵,可以任意转换时空.',0,0
+	db	'打开六芒星阵,需要六块三角石板.',0,0
+aqing_msg:
+	db	2
+	db	'这位客官也是来吃豆腐的么?',0,0
+	db	'我的豆腐又白又嫩,你不想尝尝?',0,0
+gongzi_msg:
+	db	2
+	db	'潘小莲的豆腐真好吃.',0,0
+	db	'每次去豆腐店,总要买上一斤二两.',0,0
+	db	'太好了,我可以吃你的豆腐吗?',0,0
+	db	'嘻嘻,穿上很漂亮吧.',0,0
+boy_msg:
+	db	2
+	db	'我最爱吃糖葫芦了,你喜欢吃吗?',0,0
+	db	'嘻嘻,昨天捡到个亮闪闪的东西,戴上去晕头转向,真好玩.',0,0
+	db	'太棒了,你用糖葫芦跟我换了吧!',0,0
+	db	'你给我的糖葫芦真好吃.',0,0
+cooker_msg:
+	db	1
+	db	'真奇怪,我条案上的肉不见了,真是急人!',0,0
+	db	'我用这把祖传的宝刀换你身上的猪肉,你换吗?',0,0
+	db	'真是谢谢你啊,我的祖传宝刀还好用吗?',0,0
+hexi_msg:
+	db	1
+	db	'你也喜欢钓鱼吗,南郊有个鱼塘,里面有好多鱼呀!',0,0
+	db	'这位客官身上的鱼可以送给小人吗?',0,0
+	db	'我前天钓鱼钓上来一把破剑,留著也是无用,就送给客官了!',0,0
+shutong_msg:
+	db	3
+	db	'顾先生说过,寸金难买寸光阴呦.',0,0
+	db	'顾先生真有学问,光毛笔就一大堆,我昨天还捡了一支.',0,0
+	db	'人之初性本善...上大人孔已己...下面是...',0,0
+tailor1_msg:
+	db	1
+	db	'这位客官,想做身衣服吗?',0,0
+tailor2_msg:
+	db	1
+	db	'真是不巧,我的老花镜不见了,现在什么都做不了..唉!',0,0
+	db	'你身上的老花镜反正也用不到,送给他吗?',0,0
+	db	'太感谢了,看你也是穷小子,这件精制布衣就送给你了!',0,0
+waiter_msg:
+	db	2
+	db	'这位客官进来喝杯茶歇歇腿吧!',0,0
+	db	'客官想来点什么,别看我们店小,东西可不少!',0,0
+yanshang_msg:
+	db	1
+	db	'这些官没一个不贪的,几个小钱就能让他们比孙子还听话!',0,0
+	db	'老夫一生致力于炼丹,你身上的仙丹可否让我研究研究!',0,0
+	db	'大恩不言谢,这件[金环锁子甲]乃赵云遗物,老夫就送给你了!',0,0
+pingasi_msg:
+	db	2
+	db	'都是那个贼人,把我害成这个样子,我...我一直记得他!',0,0
+	db	'我家小爷的书缺了两页,所以总是说瞧不懂,那两页就在那贼人身上',0,0
+	db	'你身上这两页纸好眼熟,能给我看看吗?',0,0
+	db	'你看,加上这两页,就是一本书了!',0,0
+siqi_msg:
+	db	2
+	db	'我门尊主不但武功精深,文采更是不凡.',0,0
+	db	'我们四姐妹从小就跟随尊主,一直行影不离.',0,0
+xiaohong_msg:
+	db	2
+	db	'以前公子常吟诵"小红低唱我吹萧",如今萧在人无,唉!',0,0
+	db	'这里大家都对我很好,可是我．．．',0,0
+	db	'你身上的白玉箫是我家公子以前身上之物,可否送给我以作纪念',0,0
+	db	'门主送给我一把[红拂尘],我无意学武,就送给你了!',0,0
+langren2_msg:
+	db	1
+	db	'唉!来了这么多天也没能见到花讽院主,你说是不是我带的礼物太少了',0,0
+tailang_msg:
+	db	3
+	db	'为了吃,为了吃,一天都在忙.',0,0
+	db	'我一顿能吃10个包子,是不是该申请急你死记录?',0,0
+	db	'师傅总是不给我吃饱,嘻嘻...我偷了他的...',0,0
+	db	'包子!我最爱吃的包子!不管那么多了,你给我包子,我就用这本书跟你换了!',0,0
+	db	'你的包子真好吃,呵呵!',0,0
+shishu_msg:
+	db	2
+	db	'我家主人真是学识渊博,那天她吟诵的清心普善咒真是博大精深',0,0
+	db	'真可惜,当时没有纸笔,没办法将那篇清心普善咒记录下来',0,0
+	db	'你有笔,太好了,借我用一下吧!',0,0
+	db	'我现在还记得清清楚楚,现在就默写下来给你',0,0
+
+flower_msg
+	db	1
+	db	'客官买花吗?',0,0
+gelangtai_msg
+	db	1
+	db	'高价收购,价格公道,童叟无欺',0,0
+hetieshou_msg
+	db	1
+	db	'挑件趁手的兵器吧',0,0
+pingyizhi_msg
+	db	1
+	db	'终日在江湖上混,身边总要备些伤药吧',0,0
+seller_msg
+	db	1
+	db	'又大又甜的糖葫芦呦',0,0
+tufu_msg
+	db	1
+	db	'嘿嘿,没了我胡屠户,就只能吃混毛猪',0,0
+zahuofan_msg
+	db	1
+	db	'居家过日子,买点杂货?',0,0
+chahua_msg
+	db	1
+	db	'正宗的十八学士茶花,只有我们大理才有',0,0
+fulai_msg
+	db	1
+	db	'天气寒冷,喝碗稣油茶暖暖身子吧',0,0
+killer_msg:
+	db	1
+	db	'小兔崽子儿,我看你是不想活了.',0,0
+	else
+daode_msg:
+	db	2
+	db	'到碿盽├ぇ丁,琁璶ネр搐.',0,0
+	db	'︹琌,琌︹.',0,0
+libai_msg:
+	db	1
+	db	'ネ眔種斗荷舧,馋ㄏ娟癸る.',0,0
+xuebao_msg:
+	db	1
+	db	'&$$^&^^(^(',0,0
+guest_msg:
+	db	2
+	db	'钮弧Τせ▇琍皚,ヴ種锣传.',0,0
+	db	'ゴ秨せ▇琍皚,惠璶せ遏àホ狾.',0,0
+aqing_msg:
+	db	2
+	db	'硂﹛琌ㄓě籊?',0,0
+	db	'иě籊フ灌,ぃ稱沽沽?',0,0
+gongzi_msg:
+	db	2
+	db	'硷浆ě籊痷.',0,0
+	db	'–Ωě籊┍,羆璶禦ょㄢ.',0,0
+	db	'び,иě籊盾?',0,0
+	db	'糎糎,簘獹.',0,0
+boy_msg:
+	db	2
+	db	'и程稲縸脯莫,尺舧盾?',0,0
+	db	'糎糎,琎ぱ具獹皗皗狥﹁,拦穡繷锣,痷.',0,0
+	db	'び次,ノ縸脯莫蛤и传!',0,0
+	db	'倒и縸脯莫痷.',0,0
+cooker_msg:
+	db	1
+	db	'痷┣,и兵ψぃǎ,痷琌!',0,0
+	db	'иノ硂р肚腳传ō睫ψ,传盾?',0,0
+	db	'痷琌谅谅摆,и肚腳临ノ盾?',0,0
+hexi_msg:
+	db	1
+	db	'尺舧敞辰盾,玭Τ辰俄,ńΤ辰!',0,0
+	db	'硂﹛ō辰癳倒盾?',0,0
+	db	'и玡ぱ敞辰敞ㄓр瘆糃,痙帝琌礚ノ,碞癳倒﹛!',0,0
+shutong_msg:
+	db	3
+	db	'臮ネ弧筁,螟禦潮绥.',0,0
+	db	'臮ネ痷Τ厩拜,を掸碞帮,и琎ぱ临具や.',0,0
+	db	'ぇ┦セ到...ふ...琌...',0,0
+tailor1_msg:
+	db	1
+	db	'硂﹛,稱暗ō︾狝盾?',0,0
+tailor2_msg:
+	db	1
+	db	'痷琌ぃォ,иρ描ぃǎ,瞷ぐ常暗ぃ..!',0,0
+	db	'ōρ描はタノぃ,癳倒盾?',0,0
+	db	'び稰谅,琌絘,硂ン弘ガ︾碞癳倒!',0,0
+waiter_msg:
+	db	2
+	db	'硂﹛秈ㄓ耻狹凡凡籐!',0,0
+	db	'﹛稱ㄓ翴ぐ,и┍,狥﹁ぃぶ!',0,0
+yanshang_msg:
+	db	1
+	db	'硂ㄇ﹛⊿ぃ砱,窥碞琵ゑ甝临钮杠!',0,0
+	db	'ρひネ璓芬う,ōう琵и╯╯!',0,0
+	db	'ぃē谅,硂ン[吏玛ヒ]化お框,ρひ碞癳倒!',0,0
+pingasi_msg:
+	db	2
+	db	'常琌ê搁,ри甡Θ硂妓,и...и癘眔!',0,0
+	db	'и產份ㄢ,┮羆琌弧罖ぃ来,êㄢ碞ê搁ō',0,0
+	db	'ō硂ㄢ泊剪,倒и盾?',0,0
+	db	',硂ㄢ,碞琌セ!',0,0
+siqi_msg:
+	db	2
+	db	'и碙ぃ猌弘瞏,ゅ琌ぃ.',0,0
+	db	'и﹋ゝ眖碞蛤繦碙,︽紇ぃ瞒.',0,0
+xiaohong_msg:
+	db	2
+	db	'玡そ盽粀"佰и拷",さ拷礚,!',0,0
+	db	'硂ń產常癸и,琌и',0,0
+	db	'ōフド颅琌и產そ玡ōぇ,癳倒и├',0,0
+	db	'癳倒ир[┴剐],и礚種厩猌,碞癳倒!',0,0
+langren2_msg:
+	db	1
+	db	'!ㄓ硂ぱ⊿ǎ控皘,弧琌ぃ琌и盿搂びぶ',0,0
+tailang_msg:
+	db	3
+	db	',,ぱ常Γ.',0,0
+	db	'и箉10,琌ぃ琌赣ビ叫癘魁?',0,0
+	db	'畍撑羆琌ぃ倒и埂,糎糎...и敖...',0,0
+	db	'!и程稲!ぃ恨ê,倒и,и碞ノ硂セ蛤传!',0,0
+	db	'痷,!',0,0
+shishu_msg:
+	db	2
+	db	'и產痷琌厩醚瞁痴,êぱ粀睲み炊到〨痷琌痴弘瞏',0,0
+	db	'痷堡,讽⊿Τ掸,⊿快猭盢ê絞睲み炊到〨癘魁ㄓ',0,0
+	db	'Τ掸,び,иノ!',0,0
+	db	'и瞷临癘眔睲睲贰贰,瞷碞纐糶ㄓ倒',0,0
+
+flower_msg
+	db	1
+	db	'﹛禦盾?',0,0
+gelangtai_msg
+	db	1
+	db	'蔼基Μ潦,基そ笵,担礚篡',0,0
+hetieshou_msg
+	db	1
+	db	'珼ン禭も竟',0,0
+pingyizhi_msg
+	db	1
+	db	'沧ら打睼,ō娩羆璶称ㄇ端媚',0,0
+seller_msg
+	db	1
+	db	'并縸脯莫绥',0,0
+tufu_msg
+	db	1
+	db	'糑糑,⊿и璊監め,碞睼を睫',0,0
+zahuofan_msg
+	db	1
+	db	'﹡產筁ら,禦翴馒砯?',0,0
+chahua_msg
+	db	1
+	db	'タ﹙厩,Τи瞶Τ',0,0
+fulai_msg
+	db	1
+	db	'ぱ碒,耻窲縬猳穢穢ō',0,0
+killer_msg:
+	db	1
+	db	'ㄟ劓ㄠ,и琌ぃ稱.',0,0
+	endif
+

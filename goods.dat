@@ -1,0 +1,451 @@
+	include h/gmud.h
+	include h/id.h
+	
+	public	goods_name_tbl
+	public	goods_attr_tbl
+;---------------------------------------------------------------
+; food drug weapon head cloth equip hand foot other
+;---------------------------------------------------------------
+goods_name_tbl:
+	if	scode
+	db	'none',0ffh
+	db	'烤鸡腿',0ffh
+	db	'包子',0ffh
+	db	'酥油茶',0ffh
+	db	'翡翠豆腐',0ffh
+	db	'猪肉',0ffh
+	db	'糖葫芦',0ffh
+	db	'白玉豆腐',0ffh
+	db	'金创药',0ffh
+	db	'生肌膏',0ffh
+	db	'海外仙丹',0ffh
+	db	'钢刀',0ffh
+	db	'菜刀',0ffh
+	db	'匕首',0ffh
+	db	'檀香扇',0ffh
+	db	'护手钩',0ffh
+	db	'杀猪刀',0ffh
+	db	'长剑',0ffh
+	db	'缝衣针',0ffh
+	db	'麻绳',0ffh
+	db	'园工剪',0ffh
+	db	'钢杖',0ffh
+	db	'长鞭',0ffh
+	db	'鬼头刀',0ffh
+	db	'紫金刀',0ffh
+	db	'梨花鞭',0ffh
+	db	'拂尘',0ffh
+	db	'柳玉刀',0ffh
+	db	'红拂',0ffh
+	db	'白玉萧',0ffh
+	db	'花蝶扇',0ffh
+	db	'河豚毒',0ffh
+	db	'精钢杖',0ffh
+	db	'青锋剑',0ffh
+	db	'铁拐',0ffh
+	db	'铁剑',0ffh
+	db	'楚妃剑',0ffh
+	db	'凝碧剑',0ffh
+	db	'细剑',0ffh
+	db	'黑衣',0ffh
+	db	'老花镜',0ffh
+	db	'绿牡丹',0ffh
+	db	'布衣',0ffh
+	db	'精制布衣',0ffh
+	db	'皮背心',0ffh
+	db	'粉红绸衫',0ffh
+	db	'红杜鹃',0ffh
+	db	'绣花小鞋',0ffh
+	db	'白玫瑰',0ffh
+	db	'茶花',0ffh
+	db	'轻花绸衫',0ffh
+	db	'洒花缎鞋',0ffh
+	db	'宝蓝缎衫',0ffh
+	db	'夜行衣',0ffh
+	db	'渌水罗衣',0ffh
+	db	'轻纱长裙',0ffh
+	db	'黑眼罩',0ffh
+	db	'披风',0ffh
+	db	'武道服',0ffh
+	db	'道袍',0ffh
+	db	'白罗袍',0ffh
+	db	'绸袍',0ffh
+	db	'金锁子甲',0ffh
+	db	'降魔袍',0ffh
+	db	'霓虹羽衣',0ffh
+	db	'雪山白袍',0ffh
+	db	'亮银甲',0ffh
+	db	'豹皮',0ffh
+	db	'拳经',0ffh
+	db	'焦黄纸页',0ffh
+	db	'惊天刀谱',0ffh
+	db	'手抄本',0ffh
+	db	'毛笔',0ffh
+	db	'钓杆',0ffh
+	db	'鲤鱼',0ffh
+	db	'牛皮束带',0ffh
+	db	'鱼篓',0ffh
+	db	'三角石板',0ffh
+	db	'女儿红',0ffh
+	db	'屠龙刀',0ffh
+	db	'绣花针',0ffh
+	db	'菜花宝典',0ffh
+	else
+	db	'none',0ffh
+	db	'疦蔓籐',0ffh
+	db	'',0ffh
+	db	'秔猳',0ffh
+	db	'籅籄ě籊',0ffh
+	db	'睫ψ',0ffh
+	db	'縸脯莫',0ffh
+	db	'フドě籊',0ffh
+	db	'承媚',0ffh
+	db	'ネ籌',0ffh
+	db	'う',0ffh
+	db	'葵',0ffh
+	db	'垫',0ffh
+	db	'',0ffh
+	db	'廊',0ffh
+	db	'臔も筥',0ffh
+	db	'炳睫',0ffh
+	db	'糃',0ffh
+	db	'羅︾皐',0ffh
+	db	'陈梅',0ffh
+	db	'堕芭',0ffh
+	db	'葵',0ffh
+	db	'聾',0ffh
+	db	'碍繷',0ffh
+	db	'档',0ffh
+	db	'冰聾',0ffh
+	db	'┴剐',0ffh
+	db	'琱ド',0ffh
+	db	'┴',0ffh
+	db	'フド拷',0ffh
+	db	'胶',0ffh
+	db	'猠砨瑀',0ffh
+	db	'弘葵',0ffh
+	db	'獵網糃',0ffh
+	db	'臟╀',0ffh
+	db	'臟糃',0ffh
+	db	'贰糃',0ffh
+	db	'井貉糃',0ffh
+	db	'灿糃',0ffh
+	db	'堵︾',0ffh
+	db	'ρ描',0ffh
+	db	'厚╠う',0ffh
+	db	'ガ︾',0ffh
+	db	'弘ガ︾',0ffh
+	db	'ブ璉み',0ffh
+	db	'瑚璵',0ffh
+	db	'肶',0ffh
+	db	'赂綾',0ffh
+	db	'フ豪',0ffh
+	db	'',0ffh
+	db	'淮瑚璵',0ffh
+	db	'蟬絭綾',0ffh
+	db	'腳屡絭璵',0ffh
+	db	'︽︾',0ffh
+	db	'振霉︾',0ffh
+	db	'淮溉',0ffh
+	db	'堵泊竛',0ffh
+	db	'┸',0ffh
+	db	'猌笵狝',0ffh
+	db	'笵砊',0ffh
+	db	'フ霉砊',0ffh
+	db	'瑚砊',0ffh
+	db	'玛ヒ',0ffh
+	db	'臸砊',0ffh
+	db	'繭璱π︾',0ffh
+	db	'撤フ砊',0ffh
+	db	'獹蝗ヒ',0ffh
+	db	'癨ブ',0ffh
+	db	'竒',0ffh
+	db	'礘独',0ffh
+	db	'佩ぱ眯',0ffh
+	db	'もйセ',0ffh
+	db	'を掸',0ffh
+	db	'敞',0ffh
+	db	'肬辰',0ffh
+	db	'ブ盿',0ffh
+	db	'辰罬',0ffh
+	db	'àホ狾',0ffh
+	db	'ㄠ',0ffh
+	db	'監纒',0ffh
+	db	'赂皐',0ffh
+	db	'垫腳ㄥ',0ffh
+	endif
+
+;---------------------------------------
+;type sub_type money
+;---------------------------------------
+goods_attr_tbl:
+	db	0,0,0,0,0,0,0,0	;none
+	db	FOOD_WU,0	;chicken
+	db	160,0,0,0
+	dw	30
+	db	FOOD_WU,0	;baozi
+	db	120,0,0,0
+	dw	20
+	db	FOOD_WU,0	;butter_tea
+	db	180,200,0,0
+	dw	150
+	db	FOOD_WU,0	;green_doufu
+	db	160,0,0,0
+	dw	55
+	db	FOOD_WU,0	;meat
+	db	240,0,0,0
+	dw	100
+	db	FOOD_WU,0	;tang_hulu
+	db	60,0,0,0
+	dw	50
+	db	FOOD_WU,0	;white_doufu
+	db	80,0,0,0
+	dw	35
+	db	DRUG_WU,0	;yao
+	db	1,0,0,0
+	dw	2000
+	db	DRUG_WU,0	;shengji
+	db	0,0,0,0
+	dw	3000
+	db	DRUG_WU,1	;dan
+	db	5,0,0,0
+	dw	3000
+	db	WEAPON_WU,BLADE_QI	;blade
+	db	25,0,-1,0
+	dw	600
+	db	WEAPON_WU,BLADE_QI	;kitchen_knife
+	db	17,0,0,0
+	dw	100
+	db	WEAPON_WU,SWORD_QI	;dagger
+	db	5,0,0,0
+	dw	50
+	db	WEAPON_WU,SWORD_QI	;fan
+	db	15,0,0,0
+	dw	1500
+	db	WEAPON_WU,BLADE_QI	;hock
+	db	55,5,-3,0
+	dw	30000
+	db	WEAPON_WU,BLADE_QI	;knife
+	db	25,0,0,0
+	dw	1000
+	db	WEAPON_WU,SWORD_QI	;long_sword
+	db	25,0,-1,0
+	dw	600
+	db	WEAPON_WU,SWORD_QI	;needle
+	db	10,0,0,0
+	dw	70
+	db	WEAPON_WU,WHIP_QI	;rope
+	db	1,0,0,0
+	dw	0
+	db	WEAPON_WU,SWORD_QI	;scissors
+	db	15,0,0,0
+	dw	1000
+	db	WEAPON_WU,STAFF_QI	;staff
+	db	28,0,-2,0
+	dw	700
+	db	WEAPON_WU,WHIP_QI	;whip
+	db	20,0,0,0
+	dw	500
+	db	WEAPON_WU,BLADE_QI	;gui_blade
+	db	35,3,0,0
+	dw	800
+	db	WEAPON_WU,BLADE_QI	;gold_blade
+	db	55,0,-2,0
+	dw	20000
+	db	WEAPON_WU,WHIP_QI	;flower_whip
+	db	70,0,-2,0
+	dw	100000
+	db	WEAPON_WU,WHIP_QI	;fuchen
+	db	35,0,0,0
+	dw	20000
+	db	WEAPON_WU,BLADE_QI	;lblade
+	db	40,0,-1,0
+	dw	20000
+	db	WEAPON_WU,WHIP_QI	;red_fuchen
+	db	55,0,-1,0
+	dw	40000
+	db	WEAPON_WU,SWORD_QI	;xiao
+	db	15,0,0,0
+	dw	5500
+	db	WEAPON_WU,BLADE_QI	;flower_fan
+	db	35,0,0,0
+	dw	75000
+	db	WEAPON_WU,BLADE_QI	;hetun_blade
+	db	55,0,-2,0
+	dw	50000
+	db	WEAPON_WU,STAFF_QI	;gang_zhang
+	db	35,0,0,0
+	dw	5000
+	db	WEAPON_WU,SWORD_QI	;qingfeng_sword
+	db	65,0,0,0
+	dw	7000
+	db	WEAPON_WU,STAFF_QI	;tie_guai
+	db	20,0,0,0
+	dw	1000
+	db	WEAPON_WU,SWORD_QI	;tie_sword
+	db	30,0,0,0
+	dw	1000
+	db	WEAPON_WU,SWORD_QI	;chufei_sword
+	db	45,0,0,0
+	dw	10000
+	db	WEAPON_WU,SWORD_QI	;ningbi_sword
+	db	60,0,0,0
+	dw	30000
+	db	WEAPON_WU,SWORD_QI	;xi_jian
+	db	30,0,0,0
+	dw	700
+	db	EQUIP_WU,CLOTH_ARM	;black_cloth
+	db	45,0,3,0
+	dw	50000
+	db	EQUIP_WU,HEAD_ARM	;glasses
+	db	0,0,0,0
+	dw	100
+	db	EQUIP_WU,HEAD_ARM	;green_flower
+	db	0,0,0,0
+	dw	20
+	db	EQUIP_WU,CLOTH_ARM	;cloth
+	db	5,0,0,0
+	dw	8
+	db	EQUIP_WU,CLOTH_ARM	;fine_cloth
+	db	15,0,0,0
+	dw	500
+	db	EQUIP_WU,ARMOR_ARM	;beixin
+	db	15,0,-1,0
+	dw	1000
+	db	EQUIP_WU,CLOTH_ARM	;pink_cloth
+	db	10,0,0,0
+	dw	600
+	db	EQUIP_WU,HEAD_ARM	;red_flower
+	db	0,0,0,0
+	dw	20
+	db	EQUIP_WU,BOOTS_ARM	;shoes
+	db	5,0,0,0
+	dw	300
+	db	EQUIP_WU,HEAD_ARM	;white_rose
+	db	0,0,0,0
+	dw	20
+	db	EQUIP_WU,HEAD_ARM	;tea_flower
+	db	0,0,0,0
+	dw	40
+	db	EQUIP_WU,CLOTH_ARM	;fcloth
+	db	8,0,0,0
+	dw	100
+	db	EQUIP_WU,BOOTS_ARM	;fshoes
+	db	10,0,3,0
+	dw	300
+	db	EQUIP_WU,CLOTH_ARM	;silk_cloth
+	db	0,0,10,0
+	dw	300
+	db	EQUIP_WU,CLOTH_ARM	;night_cloth
+	db	0,0,6,0
+	dw	80000
+	db	EQUIP_WU,CLOTH_ARM	;fancy_skirt
+	db	10,0,5,0
+	dw	1500
+	db	EQUIP_WU,CLOTH_ARM	;skirt
+	db	1,0,0,0
+	dw	10
+	db	EQUIP_WU,HEAD_ARM	;eye_patch
+	db	3,3,0,0
+	dw	100
+	db	EQUIP_WU,SURCOAT_ARM	;pifeng
+	db	5,0,2,0
+	dw	2000
+	db	EQUIP_WU,CLOTH_ARM	;martial_cloth
+	db	5,5,0,0
+	dw	500
+	db	EQUIP_WU,CLOTH_ARM	;taoist_cloth
+	db	5,0,0,0
+	dw	300
+	db	EQUIP_WU,CLOTH_ARM	;baipao
+	db	15,0,0,0
+	dw	400
+	db	EQUIP_WU,CLOTH_ARM	;choupao
+	db	4,0,0,0
+	dw	600
+	db	EQUIP_WU,ARMOR_ARM	;gold_armor
+	db	60,0,-5,0
+	dw	10000
+	db	EQUIP_WU,ARMOR_ARM	;xiangmo_pao
+	db	10,0,5,0
+	dw	2000
+	db	EQUIP_WU,CLOTH_ARM	;nihong_yuyi
+	db	10,0,8,0
+	dw	3000
+	db	EQUIP_WU,CLOTH_ARM	;snow_baipao
+	db	4,0,0,0
+	dw	600
+	db	EQUIP_WU,ARMOR_ARM	;silver_armor
+	db	45,0,-3,0
+	dw	5000
+	db	EQUIP_WU,ARMOR_ARM	;baopi
+	db	40,0,0,0
+	dw	5000
+	db	BOOK_WU,0	;hand_book
+	dw	book1_skill,0
+	dw	500
+	db	BOOK_WU,0	;yellow_paper
+	dw	book2_skill,0
+	dw	150
+	db	BOOK_WU,0	;blade_book
+	dw	book3_skill,0
+	dw	150
+	db	BOOK_WU,0	;force_book
+	dw	book4_skill,0
+	dw	100
+	db	OTHER_WU,0	;brush
+	db	0,0,0,0
+	dw	50
+	db	EQUIP_WU,HANDS_ARM	;diaogan
+	db	0,0,0,0
+	dw	300
+	db	FOOD_WU,0	;fish
+	db	250,0,0,0
+	dw	250
+	db	EQUIP_WU,WAIST_ARM	;skin_belt
+	db	2,0,2,0
+	dw	5000
+	db	OTHER_WU,0	;yulou
+	db	0,0,0,0
+	dw	100
+	db	OTHER_WU,0	;sanjiao
+	db	0,0,0,0
+	dw	0
+	db	OTHER_WU,0	;meijiu
+	db	0,0,0,0
+	dw	380
+	db	WEAPON_WU,BLADE_QI	;tulong
+	db	88,5,-10,0
+	dw	30000
+	db	WEAPON_WU,SWORD_QI	;needle
+	db	99,10,5,0
+	dw	50000
+	db	BOOK_WU,0	;baodian
+	dw	book5_skill,0
+	dw	0
+	db	0ffh
+	
+;----------------------------------------------	;
+; skill_name cost max_skill 0
+; exp_required 
+;----------------------------------------------
+book1_skill:
+	db	2
+	db	BASIC_PARRY_KF,250
+	db	MENGHU_KF,200
+book2_skill:
+	db	2
+	db	BASIC_BARE_KF,250
+	db	BASIC_DODGE_KF,250
+book3_skill:
+	db	2
+	db	BASIC_BLADE_KF,250
+	db	YIDAO_KF,200
+book4_skill:
+	db	2
+	db	BASIC_FORCE_KF,250
+	db	SANHUA_KF,200
+book5_skill:
+	db	2
+	db	LOOKS_KF,250
+	db	XI_KF,100

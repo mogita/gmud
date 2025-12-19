@@ -1,0 +1,518 @@
+perform_tbl:
+	dw	zhangdao_sucess_msg 	
+	dw	zhangdao_over_msg 	
+	dw	daoying_sucess_msg 	
+	dw	sanhua_sucess_msg 	
+	dw	sanhua_over_msg 	
+	dw	liulang_sucess_msg 	
+	dw	luoying_sucess_msg 	
+	dw	luoying_shoot_msg 	
+	dw	luoying_dodge_msg 	
+	dw	luoying_shoot_msg1 	
+	dw	luoying_dodge_msg1 	
+	dw	feizhi_sucess_msg 	
+	dw	feizhi_shoot_msg 	
+	dw	feizhi_dodge_msg 	
+	dw	honglian_sucess_msg 	
+	dw	leidong_sucess_msg 	
+	dw	fenshen_sucess_msg 	
+	dw	fenshen_over_msg 	
+	dw	yianmu_sucess_msg 	
+	dw	yianmu_over_msg 	
+	dw	lianzhan_sucess_msg 	
+	dw	yidao_sucess_msg 	
+	dw	chan_sucess_msg 	
+	dw	chan_shoot_msg 	
+	dw	chan_dodge_msg 	
+	dw	lian_sucess_msg 	
+	dw	lian_over_msg 	
+	dw	taoyue_sucess_msg 	
+	dw	ji_sucess_msg 	
+	dw	ji_shoot_msg 	
+	dw	ji_shoot_msg1 	
+	dw	ji_dodge_msg 	
+	dw	luanhuan_sucess_msg 	
+	dw	luanhuan_shoot_msg 	
+	dw	luanhuan_dodge_msg 	
+	dw	yinyang_sucess_msg 	 
+	dw	yinyang_attack_msg 	
+	dw	yinyang_shoot_msg 	
+	dw	yinyang_dodge_msg 	
+	dw	zhen_sucess_msg 	
+	dw	zhen_dodge_msg 	
+	dw	zhen_shoot_msg 	
+	dw	zhen_shoot_msg1 	
+	dw	zhen_dodge_msg1 	
+	dw	bingxin_sucess_msg 	
+	dw	bingxin_over_msg 	
+	dw	liuchu_sucess_msg 	
+	dw	shengui_sucess_msg 	
+	dw	shengui_shoot_msg 	
+	dw	shengui_dodge_msg 	
+	dw	yianmu_fail_msg 	
+	dw	heal_enable_msg 
+	dw	heal_maxneili_msg 
+	dw	heal_nohurt_msg 
+	dw	heal_badhurt_msg 
+	dw	heal_sucess_msg 
+	dw	heal_over_msg 
+	dw	heal_level_msg 
+	dw	dazuo_level_msg 
+	dw	heal_noeff_msg 
+	dw	heal_noeff_msg1 
+	dw	recover_over_msg 
+	dw	recover_hp_msg 
+	dw	jiali_flow_msg 
+	dw	level_msg 
+	dw	suit_msg 
+	dw	neili_msg 
+	dw	not_neili_msg 
+	dw	using_msg 
+	dw	busy_msg 
+	dw	man_busy_msg 
+	dw	npc_busy_msg 
+	dw	not_str_msg 
+
+	if	scode
+zhangdao_sucess_msg:	
+	db	'$N呼喝一声，将混元一气功逼到双掌，掌心闪出奇异的光芒，掌缘锋利竟如钢刀一般！',0
+	db	0
+zhangdao_over_msg:	
+	db	'$N缓缓收回内力，掌法也恢复平常。',0
+	db	0
+daoying_sucess_msg:	
+	db	'$N使出八卦门刀影掌绝学，一时间刀光闪闪，掌风呼啸，刀光掌影直向$n扑来！',0
+	db	0
+sanhua_sucess_msg:	
+	db	'$N凝神运功，周身泛出一片七彩绚烂之色，似乎披了一见五彩霓裳，身法骤然变快！',0
+	db	0
+sanhua_over_msg:	
+	db	'$N三花心法用毕，身法也恢复正常。',0
+	db	0
+liulang_sucess_msg:	
+	db	'$N使出柳浪闻莺绝技，向$n同时击出两掌一刀，一时间刀浪如柳，掌风如莺！',0
+	db	0
+luoying_sucess_msg:	
+	db	'$N手中$w轻舞，划出一个又一个圈子，$n跟著鞭圈一绕，登时眼花缭乱！',0
+	db	0
+luoying_shoot_msg:	
+	db	'$n手中兵刃被鞭圈带动连转几圈，再也把持不定，一下子脱手飞出！',0
+	db	0
+luoying_dodge_msg:	
+	db	'$n身手敏捷，见机急快，连忙随著鞭势运力抽出，锵的一声逃过兵刃被夺之厄！',0
+	db	0
+luoying_shoot_msg1:	
+	db	'$n眼见漫天鞭影当头罩下，躲无可躲，架无可架，一下子卷入鞭圈之中！',0
+	db	0
+luoying_dodge_msg1:	
+	db	'$n眼见不好，紧急中一个就地十八滚，滚出数丈之外，却也大感狼狈！',0
+	db	0
+feizhi_sucess_msg:	
+	db	'$N运足内力长啸一声，将手中$w向$n猛掷过来，去势急劲，当真快若闪电！',0
+	db	0
+feizhi_shoot_msg:	
+	db	'$n吓得目瞪口呆，竟忘了闪避，这一杖在$n$l对穿而过，鲜血溅得满地！',0
+	db	0
+feizhi_dodge_msg:	
+	db	'没想到$n身法奇快，一个燕子三抄水凌空跃出数丈，$w竟未碰到分毫！',0
+	db	0
+honglian_sucess_msg:	
+	db	'$N合眼默诵红莲教义：去残除恶，唯我光明！忽地睁开双眼，似乎增加了战斗力！',0
+	db	0
+leidong_sucess_msg:	
+	db	'$N默念红莲教义，周身□啪做响，真气流转间，好像手上的力道加强了！',0
+	db	0
+fenshen_sucess_msg:	
+	db	'$N双手合掌身形急转，一声低喝中，身影一分为二，$n一时竟分辩不出真假！',0
+	db	0
+fenshen_over_msg:	
+	db	'$N忍法影分身运行完毕，制造出来的幻影也跟著消失。',0
+	db	0
+yianmu_sucess_msg:	
+	db	'$N双手连挥，一掌击在地上，腾的一声爆起一阵烟幕，$n眼前顿时一片昏暗！',0
+	db	0
+yianmu_over_msg:	
+	db	'$n识破了$N的烟幕诡计，攻守自如多了。',0
+	db	0
+lianzhan_sucess_msg:	
+	db	'$N刀指苍穹蓄势发力，忽地使出旋风三连斩绝技，身形如风连续劈出三刀！',0
+	db	0
+yidao_sucess_msg:	
+	db	'$N反手握刀纵声长啸，霎时间天地为之变色，这一刀之势虽然平平，却威力惊人！',0
+	db	0
+chan_sucess_msg:	
+	db	'$N每一招均是以弧形刺出，弧形收回，绵绵不绝，逐步向$n收紧！',0
+	db	0
+chan_shoot_msg:	
+	db	'太极剑意散发出的细丝越积越多，似是积成了一团团丝棉，将$n紧紧裹了起来！',0
+	db	0
+chan_dodge_msg:	
+	db	'$n大叫一声不好，一个细胸巧翻云远远跃出丈外。',0
+	db	0
+lian_sucess_msg:	
+	db	'$N手中剑不断划圈，剑光圈一个未消另一个再生，这光圈剑阵一出，真是守御滴水不漏！',0
+	db	0
+lian_over_msg:	
+	db	'$N剑式一缓，剑上的大小光圈随即不见。',0
+	db	0
+taoyue_sucess_msg:	
+	db	'$N剑尖斜指，使出太极剑绝学三环套月，连环三招直向$n攻来！',0
+	db	0
+ji_sucess_msg:	
+	db	'$N右脚实，左脚虚，运起 [挤] 字诀，粘连粘随，右掌翻出已搭住$n左手！',0
+	db	0
+ji_shoot_msg:	
+	db	'跟著$N横劲发出，$n给这么一挤，招式中的劲力打了个空，心中空荡荡的十分难受！',0
+	db	0
+ji_shoot_msg1:	
+	db	'$n见此情景，一声惊噫，连忙收回自己的劲力，闪身避让！',0
+	db	0
+ji_dodge_msg:	
+	db	'没想到$n内力浑厚无比，$N这一挤非但分毫无功，自己反而被牵得跌出几步！',0
+	db	0
+luanhuan_sucess_msg:	
+	db	'$N将一个个太极圆圈发出，以四两之微力，拨动$n的千斤巨力 ！',0
+	db	0
+luanhuan_shoot_msg:	
+	db	'结果$n身不由己，被推进了$N的乱环阵内！',0
+	db	0
+luanhuan_dodge_msg:	
+	db	'可是$n急中生智奋力一挣，竟然脱出了 [乱环诀] 的包围！',0
+	db	0
+yinyang_sucess_msg:	 
+	db	' [太极阴阳少人修，吞吐开合问刚柔] ，这阴阳决使用时刚柔并济，委时变幻莫测！',0
+	db	0
+yinyang_attack_msg:	
+	db	'$N招式一变翻为阴手，一股绵绵劲力直向$n全身罩去 ！',0
+	db	0
+yinyang_shoot_msg:	
+	db	'$n於$N阴阳变化莫测之际，哪里还能招架，身子被太极柔劲推得跌跌撞撞！',0
+	db	0
+yinyang_dodge_msg:	
+	db	'$n大吃一惊之际，急运内力全力相抗，狼狈万状地从太极柔劲中脱得身来！',0
+	db	0
+zhen_sucess_msg:	
+	db	'突然$N双手左右连划，一个圆圈已将$n套住，太极拳的震字诀随即使出！',0
+	db	0
+zhen_dodge_msg:	
+	db	'没想到两股内力一接,$n的内力远胜於$N，$N不由踉跄倒退！',0
+	db	0
+zhen_shoot_msg:	
+	db	'太极之意连绵不断,一个圆圈未完,第二个圆圈已生,喀喇一响,$n一处骨头已被绞断！',0
+	db	0
+zhen_shoot_msg1:	
+	db	'$n急忙招架，只听啪的一声，$n和$N内力相拼相碰，各自退了几步。',0
+	db	0
+zhen_dodge_msg1:	
+	db	'$n内力深厚识得厉害，马上一阵急攻，$N登时手忙脚乱，再也来不及出招！',0
+	db	0
+bingxin_sucess_msg:	
+	db	'$N深吸一口气，全身真气流转，周身竟隐隐发出一片如冰雪般的晶莹之色！',0
+	db	0
+bingxin_over_msg:	
+	db	'$N冰心决运行完毕，笼罩在身周的护体真气逐渐散去。',0
+	db	0
+liuchu_sucess_msg:	
+	db	'$N长啸一声，使出雪山神技雪花六出，依照雪花六角之型，一瞬间向$n刺出数剑！',0
+	db	0
+shengui_sucess_msg:	
+	db	'$N使出绝技神倒鬼跌三连环，一揪一抓一拌接连三招，据说神仙也要摔个跟头！',0
+	db	0
+shengui_shoot_msg:	
+	db	'结果$n眼花缭乱，扑通一声被摔个昏天黑地，想要翻身站起，可又怎缓得出手来！',0
+	db	0
+shengui_dodge_msg:	
+	db	'可是$n内力深厚，急运内力格挡，这神鬼莫测的连环三招竟全部落空！',0
+	db	0
+yianmu_fail_msg:	
+	db	'没想到$n内力深厚，当即猛推一掌，震散了烟雾！',0
+	db	0
+heal_enable_msg:
+	db	'$N必须先选择$N要用的内功心法.',0
+	db	0
+heal_maxneili_msg:
+	db	'$N的真气不够,不能用来疗伤.',0
+	db	0
+heal_nohurt_msg:
+	db	'$N并没有受伤.',0
+	db	0
+heal_badhurt_msg:
+	db	'$N已经受伤过重,只怕一运真气便有生命危险.',0
+	db	0
+heal_sucess_msg:
+	db	'$N全身放松,坐下来开始运功疗伤.',0
+	db	0
+heal_over_msg:
+	db	'$N摧动真气,脸上一阵红一阵白,哇的一声吐出一口淤血,脸色看起来好多了.',0
+	db	0
+heal_level_msg:
+	db	'$N运功良久,一抖衣袖,长叹一声站起身来.',0
+	db	0
+dazuo_level_msg:
+	db	'$N的内功等级不够!',0,0
+heal_noeff_msg:
+	db	'过了好久好久,$N经过运功疗伤,感觉到所有的伤都好了!',0
+	db	0
+heal_noeff_msg1:
+	db	'$N运功完毕,精神焕发地站起身来.',0
+	db	0
+recover_over_msg:
+	db	'$N深深吸了几口气,脸色看起来好多了.',0
+	db	0
+recover_hp_msg:
+	db	'$N现在体力充沛.',0
+	db	0
+jiali_flow_msg:
+	db	'你目前加力上限为',2
+	dw	man_force,0
+	db	0
+level_msg:
+	db	'$N的$k修为不够.',0
+	db	0	
+suit_msg:
+	db	'$p必须配合$k使用.',0
+	db	0
+neili_msg:
+	db	'$N的内力修为不足,无法使用$p.',0
+	db	0
+not_neili_msg:
+	db	'$N的内力不够.',0
+	db	0
+using_msg:
+	db	'$N已经在使用$p了.',0
+	db	0
+busy_msg:
+	db	'$N刚使用$p绝技不久,现在还不能施用外功.',0
+	db	0
+man_busy_msg:
+	db	'你刚用完外功,还是先歇歇吧.',0
+	db	0
+npc_busy_msg:
+	db	'$n目前正自顾不暇,放手攻击吧!',0
+	db	0
+not_str_msg:
+	db	'$N臂力不够,无法使用$p!',0
+	db	0
+
+	else
+
+zhangdao_sucess_msg:	
+	db	'$N㊣耻羘盢睼じ笹蛮磝磝み皗钵▇磝絫網澈葵',0
+	db	0
+zhangdao_over_msg:	
+	db	'$N絯絯Μず磝猭確キ盽',0
+	db	0
+daoying_sucess_msg:	
+	db	'$Nㄏ紇磝荡厩丁皗皗磝㊣糞磝紇$n汲ㄓ',0
+	db	0
+sanhua_sucess_msg:	
+	db	'$N井笲㏄ō獂眒岛年ぇ︹┸ǎき眒繭籲ō猭艼礛跑е',0
+	db	0
+sanhua_over_msg:	
+	db	'$Nみ猭ノ拨ō猭確タ盽',0
+	db	0
+liulang_sucess_msg:	
+	db	'$Nㄏ琱籇臿荡м$n阑ㄢ磝丁琱磝臿',0
+	db	0
+luoying_sucess_msg:	
+	db	'$Nもい$w淮籖购伴$n蛤帝聾伴露祅泊路睹',0
+	db	0
+luoying_shoot_msg:	
+	db	'$nもい砆聾伴盿笆硈锣碭伴рぃ﹚叉も',0
+	db	0
+luoying_dodge_msg:	
+	db	'$nōも庇倍ǎ诀е硈Γ繦帝聾墩笲┾抿羘発筁砆管ぇぬ',0
+	db	0
+luoying_shoot_msg1:	
+	db	'$n泊ǎ憨ぱ聾紇讽繷竛跟礚跟琜礚琜聾伴ぇい',0
+	db	0
+luoying_dodge_msg1:	
+	db	'$n泊ǎぃ候い碞簎簎计ぇ玱稰疶疺',0
+	db	0
+feizhi_sucess_msg:	
+	db	'$N笲ìず糞羘盢もい$w$n瞨耏筁ㄓ墩玪讽痷е璝皗筿',0
+	db	0
+feizhi_shoot_msg:	
+	db	'$n纞眔ヘ傈澈а皗磷硂$n$l癸τ筁翧﹀聁眔骸',0
+	db	0
+feizhi_dodge_msg:	
+	db	'⊿稱$nō猭е縋й臘计$w澈ゼ窱だ睝',0
+	db	0
+honglian_sucess_msg:	
+	db	'$N泊纐粀浆毙竡摧埃碿斑и┛窩秨蛮泊糤驹矮',0
+	db	0
+leidong_sucess_msg:	
+	db	'$N纐├浆毙竡㏄ō堂霸暗臫痷瑈锣丁钩も笵眏',0
+	db	0
+fenshen_sucess_msg:	
+	db	'$N蛮も磝ō锣羘耻いō紇だ$n澈だ臛ぃ痷安',0
+	db	0
+fenshen_over_msg:	
+	db	'$Nг猭紇だō笲︽Ч拨硑ㄓほ紇蛤帝ア',0
+	db	0
+yianmu_sucess_msg:	
+	db	'$N蛮も硈揣磝阑乃羘脄癬皚废辊$n泊玡箉穞',0
+	db	0
+yianmu_over_msg:	
+	db	'$n醚瘆$N废辊皋璸ю',0
+	db	0
+lianzhan_sucess_msg:	
+	db	'$N籥籛墩祇┛ㄏ臂硈辟荡мō硈尿糀',0
+	db	0
+yidao_sucess_msg:	
+	db	'$Nはも搐羇羘糞繩丁ぱぇ跑︹硂ぇ墩瘤礛キキ玱佩',0
+	db	0
+chan_sucess_msg:	
+	db	'$N–┷А琌┓┓Μ壶壶ぃ荡硋˙$nΜ候',0
+	db	0
+chan_shoot_msg:	
+	db	'び伐糃種床祇灿捣禫縩禫琌縩Θ刮刮捣粗盢$n候候籷癬ㄓ',0
+	db	0
+chan_dodge_msg:	
+	db	'$n羘ぃ灿ォ陆冻环环臘',0
+	db	0
+lian_sucess_msg:	
+	db	'$Nもい糃ぃ耞购伴糃伴ゼネ硂伴糃皚痷琌眘簑ぃ簗',0
+	db	0
+lian_over_msg:	
+	db	'$N糃Α絯糃伴繦ぃǎ',0
+	db	0
+taoyue_sucess_msg:	
+	db	'$N糃弊ㄏび伐糃荡厩吏甅る硈吏┷$nюㄓ',0
+	db	0
+ji_sucess_msg:	
+	db	'$N竲龟オ竲店笲癬 [澜] 砕诌硈诌繦磝陆穎$nオも',0
+	db	0
+ji_shoot_msg:	
+	db	'蛤帝$N绢玪祇$n倒硂澜┷Αい玪ゴみい亢亢だ螟',0
+	db	0
+ji_shoot_msg1:	
+	db	'$nǎ薄春羘佩境硈ΓΜ玪皗ō磷琵',0
+	db	0
+ji_dodge_msg:	
+	db	'⊿稱$nず待玴礚ゑ$N硂澜獶だ睝礚はτ砆瞣眔禴碭˙',0
+	db	0
+luanhuan_sucess_msg:	
+	db	'$N盢び伐蛾伴祇ㄢぇ稬挤笆$nょエ ',0
+	db	0
+luanhuan_shoot_msg:	
+	db	'挡狦$nōぃパ砆崩秈$N睹吏皚ず',0
+	db	0
+luanhuan_dodge_msg:	
+	db	'琌$nいネ醇灸泵澈礛叉 [睹吏砕] 瞅',0
+	db	0
+yinyang_sucess_msg:	 
+	db	' [び伐潮锭ぶ秨拜琗] 硂潮锭∕ㄏノ琗蕾〆跑ほ馋代',0
+	db	0
+yinyang_attack_msg:	
+	db	'$N┷Α跑陆潮も壶壶玪$nō竛 ',0
+	db	0
+yinyang_shoot_msg:	
+	db	'$n$N潮锭跑て馋代ぇ悔ń临┷琜ō砆び伐琗玪崩眔禴禴疾疾',0
+	db	0
+yinyang_dodge_msg:	
+	db	'$n佩ぇ悔笲ずк疶疺窾眖び伐琗玪い叉眔ōㄓ',0
+	db	0
+zhen_sucess_msg:	
+	db	'礛$N蛮もオ硈购蛾伴盢$n甅び伐綺砕繦ㄏ',0
+	db	0
+zhen_dodge_msg:	
+	db	'⊿稱ㄢず钡,$nず环秤$N$Nぃパ鋀罹癶',0
+	db	0
+zhen_shoot_msg:	
+	db	'び伐ぇ種硈壶ぃ耞,蛾伴ゼЧ,材蛾伴ネ,池斥臫,$n矪癌繷砆当耞',0
+	db	0
+zhen_shoot_msg1:	
+	db	'$nΓ┷琜钮霸羘$n㎝$Nず窱癶碭˙',0
+	db	0
+zhen_dodge_msg1:	
+	db	'$nず瞏玴醚眔糉甡皑皚ю$N祅もΓ竲睹ㄓぃの┷',0
+	db	0
+bingxin_sucess_msg:	
+	db	'$N瞏ō痷瑈锣㏄ō澈留留祇撤垂键ぇ︹',0
+	db	0
+bingxin_over_msg:	
+	db	'$Nみ∕笲︽Ч拨泞竛ō㏄臔砰痷硋亥床',0
+	db	0
+liuchu_sucess_msg:	
+	db	'$N糞羘ㄏ撤м撤せㄌ酚撤せàぇ俐丁$n计糃',0
+	db	0
+shengui_sucess_msg:	
+	db	'$Nㄏ荡м碍禴硈吏椽ъ┱钡硈┷沮弧璶篖蛤繷',0
+	db	0
+shengui_shoot_msg:	
+	db	'挡狦$n泊路睹汲硄羘砆篖ぱ堵稱璶陆ō癬絯眔もㄓ',0
+	db	0
+shengui_dodge_msg:	
+	db	'琌$nず瞏玴笲ず咀硂碍馋代硈吏┷澈场辅',0
+	db	0
+yianmu_fail_msg:	
+	db	'⊿稱$nず瞏玴讽瞨崩磝綺床废铭',0
+	db	0
+heal_enable_msg:
+	db	'$Nゲ斗匡拒$N璶ノずみ猭.',0
+	db	0
+heal_maxneili_msg:
+	db	'$N痷ぃ镑,ぃノㄓ励端.',0
+	db	0
+heal_nohurt_msg:
+	db	'$N⊿Τ端.',0
+	db	0
+heal_badhurt_msg:
+	db	'$N竒端筁,┤笲痷獽Τネ㏑繧.',0
+	db	0
+heal_sucess_msg:
+	db	'$Nō猀,Гㄓ秨﹍笲励端.',0
+	db	0
+heal_over_msg:
+	db	'$N篟笆痷,羪皚皚フ,珃羘睯﹀,羪︹癬ㄓ.',0
+	db	0
+heal_level_msg:
+	db	'$N笲▆,л︾砈,鼓羘癬ōㄓ.',0
+	db	0
+dazuo_level_msg:
+	db	'$Nず单ぃ镑!',0,0
+heal_noeff_msg:
+	db	'筁,$N竒筁笲励端,稰谋┮Τ端常!',0
+	db	0
+heal_noeff_msg1:
+	db	'$N笲Ч拨,弘坟祇癬ōㄓ.',0
+	db	0
+recover_over_msg:
+	db	'$N瞏瞏,羪︹癬ㄓ.',0
+	db	0
+recover_hp_msg:
+	db	'$N瞷砰↘.',0
+	db	0
+jiali_flow_msg:
+	db	'ヘ玡',2
+	dw	man_force,0
+	db	0
+level_msg:
+	db	'$N$kぃ镑.',0
+	db	0	
+suit_msg:
+	db	'$pゲ斗皌$kㄏノ.',0
+	db	0
+neili_msg:
+	db	'$Nずぃì,礚猭ㄏノ$p.',0
+	db	0
+not_neili_msg:
+	db	'$Nずぃ镑.',0
+	db	0
+using_msg:
+	db	'$N竒ㄏノ$p.',0
+	db	0
+busy_msg:
+	db	'$Nㄏノ$p荡мぃ,瞷临ぃ琁ノ.',0
+	db	0
+man_busy_msg:
+	db	'ノЧ,临琌凡凡.',0
+	db	0
+npc_busy_msg:
+	db	'$nヘ玡タ臮ぃ穠,もю阑!',0
+	db	0
+not_str_msg:
+	db	'$N羥ぃ镑,礚猭ㄏノ$p!',0
+	db	0
+	endif
